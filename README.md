@@ -244,7 +244,7 @@ If you find this code, experimental protocol, or diagnostic audit methodology us
 ```bibtex
 @article{cross_orchard_grape_supervision_2026,
   title   = {Protocol Scope Mismatch and Supervision Operator Sensitivity in Cross-Orchard Grape Bunch Detection and Counting: A Controlled Mechanism Study},
-  author  = {Author One and Author Two and Corresponding Author},
+  author  = {Li, Junjie and Sang, Gaoli},
   journal = {Pattern Analysis and Applications},
   year    = {2026},
   note    = {Code and reproducibility artifacts available at https://github.com/JayLi1024/cross-orchard-grape-supervision-audit}
