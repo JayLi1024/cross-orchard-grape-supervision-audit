@@ -1,0 +1,21 @@
+# Core zero-GPU verification & statistical inference dependencies
+# (Sufficient for Quickstart A: --self-test, reproduce_n150_blind_audit.py,
+#  verify_all_paper_tables.py, and check_repo_hygiene.py)
+numpy>=1.26.0
+scipy>=1.11.0
+torch>=2.2.0
+torchvision>=0.17.0
+Pillow>=10.0.0
+matplotlib>=3.8.0
+
+# Full end-to-end GPU reproduction, unified COCO evaluation & ONNX graph audit
+# (Required for Quickstart B across the 5 public vineyard datasets;
+#  ultralytics==8.4.7 provides v8DetectionLoss.get_assigned_targets_and_loss, E2ELoss, and YOLO26n)
+pycocotools==2.0.11
+ultralytics==8.4.7
+rfdetr==1.5.2
+transformers>=4.42.0
+huggingface_hub>=0.23.0
+onnx>=1.16.0
+onnxruntime>=1.18.0
+PyYAML>=6.0

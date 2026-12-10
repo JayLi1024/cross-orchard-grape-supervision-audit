@@ -1,0 +1,5239 @@
+{
+  "schema_version": "1.0",
+  "depth_model_id": "depth-anything/Depth-Anything-V2-Small-hf",
+  "core_sampling": "inner_50pct_x_50pct_median",
+  "normalization_formula": "z_img = (d_core50_med - q50) / (q90 - q10)",
+  "k10_support_union_ids": {
+    "SWJTU": [
+      "SWJTU/train_104",
+      "SWJTU/train_108",
+      "SWJTU/train_1776",
+      "SWJTU/train_214",
+      "SWJTU/train_24",
+      "SWJTU/train_244",
+      "SWJTU/train_26",
+      "SWJTU/train_302",
+      "SWJTU/train_392",
+      "SWJTU/train_50",
+      "SWJTU/train_608",
+      "SWJTU/train_630",
+      "SWJTU/train_652",
+      "SWJTU/train_792",
+      "SWJTU/train_856",
+      "SWJTU/train_908",
+      "SWJTU/train_963_RGB",
+      "SWJTU/val_102",
+      "SWJTU/val_1066_RGB",
+      "SWJTU/val_128",
+      "SWJTU/val_400",
+      "SWJTU/val_542",
+      "SWJTU/val_550",
+      "SWJTU/val_706",
+      "SWJTU/val_74",
+      "SWJTU/val_904"
+    ],
+    "Aguiar": [
+      "Aguiar/aveleda_11_05_2021_153",
+      "Aguiar/aveleda_11_05_2021_183",
+      "Aguiar/aveleda_11_05_2021_247",
+      "Aguiar/aveleda_11_05_2021_27",
+      "Aguiar/aveleda_11_05_2021_284",
+      "Aguiar/aveleda_11_05_2021_285",
+      "Aguiar/aveleda_11_05_2021_286",
+      "Aguiar/aveleda_11_05_2021_287",
+      "Aguiar/aveleda_11_05_2021_29",
+      "Aguiar/aveleda_11_05_2021_3",
+      "Aguiar/aveleda_11_05_2021_328",
+      "Aguiar/aveleda_11_05_2021_335",
+      "Aguiar/aveleda_11_05_2021_349",
+      "Aguiar/aveleda_11_05_2021_353",
+      "Aguiar/aveleda_11_05_2021_44",
+      "Aguiar/aveleda_11_05_2021_455",
+      "Aguiar/aveleda_11_05_2021_458",
+      "Aguiar/aveleda_11_05_2021_492",
+      "Aguiar/aveleda_11_05_2021_503",
+      "Aguiar/aveleda_11_05_2021_70",
+      "Aguiar/aveleda_11_05_2021_72",
+      "Aguiar/aveleda_11_05_2021_85",
+      "Aguiar/aveleda_11_05_2021_rpi_cam_205",
+      "Aguiar/aveleda_23_06_2021_112",
+      "Aguiar/aveleda_23_06_2021_838",
+      "Aguiar/aveleda_23_06_2021_850",
+      "Aguiar/aveleda_23_06_2021_92"
+    ]
+  },
+  "images_45": {
+    "SWJTU/val_128": {
+      "dataset": "SWJTU",
+      "width": 1024,
+      "height": 591,
+      "refs": {
+        "q10": 0.01251983642578125,
+        "q50": 1.642578125,
+        "q90": 2.869140625,
+        "span80": 2.8566207885742188
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/SWJTU__val_128.npy",
+      "depth_map_sha256": "4e3457dea441836109ed7eba5430f1654f685b9ed657871d165da8d4b13f275c"
+    },
+    "SWJTU/train_652": {
+      "dataset": "SWJTU",
+      "width": 1024,
+      "height": 591,
+      "refs": {
+        "q10": 0.51953125,
+        "q50": 1.8798828125,
+        "q90": 3.416015625,
+        "span80": 2.896484375
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/SWJTU__train_652.npy",
+      "depth_map_sha256": "fe394480e0b6156c094e61352258935c58ebb2be1f5a9f011ce4d04d911062d0"
+    },
+    "SWJTU/train_244": {
+      "dataset": "SWJTU",
+      "width": 1024,
+      "height": 591,
+      "refs": {
+        "q10": 0.005603790283203125,
+        "q50": 1.759765625,
+        "q90": 2.77734375,
+        "span80": 2.771739959716797
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/SWJTU__train_244.npy",
+      "depth_map_sha256": "39bd8ee67f0465ff93ebed3b5ca7064b90ff96411a99df35b8c5e11d26de5b84"
+    },
+    "SWJTU/val_904": {
+      "dataset": "SWJTU",
+      "width": 1024,
+      "height": 591,
+      "refs": {
+        "q10": 0.08693237304687518,
+        "q50": 1.8388671875,
+        "q90": 3.015625,
+        "span80": 2.928692626953125
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/SWJTU__val_904.npy",
+      "depth_map_sha256": "f775cc2000d86a46fa23c72419a63c2ebcf61902d9a2aa0ad87cfc228f9c2608"
+    },
+    "SWJTU/train_392": {
+      "dataset": "SWJTU",
+      "width": 1024,
+      "height": 591,
+      "refs": {
+        "q10": 0.004810333251953125,
+        "q50": 1.884765625,
+        "q90": 2.73046875,
+        "span80": 2.725658416748047
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/SWJTU__train_392.npy",
+      "depth_map_sha256": "b7c5529feda6899fe2f6253b6370ad9a5c63280e2413995b7efc228fea59b191"
+    },
+    "SWJTU/train_856": {
+      "dataset": "SWJTU",
+      "width": 1024,
+      "height": 591,
+      "refs": {
+        "q10": 0.05198059082031259,
+        "q50": 1.8271484375,
+        "q90": 3.03125,
+        "span80": 2.9792694091796874
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/SWJTU__train_856.npy",
+      "depth_map_sha256": "9ed13a6c04e83d6db4d6ed01530c7a5aaeb64c340e1ff9f4d9d5ec5e48578994"
+    },
+    "SWJTU/train_630": {
+      "dataset": "SWJTU",
+      "width": 1024,
+      "height": 591,
+      "refs": {
+        "q10": 0.625,
+        "q50": 2.12109375,
+        "q90": 3.123046875,
+        "span80": 2.498046875
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/SWJTU__train_630.npy",
+      "depth_map_sha256": "ce7c713f7139a0f0452ac2bccca02642683ef6c3d17a75ad3d7875a582c2673f"
+    },
+    "SWJTU/train_26": {
+      "dataset": "SWJTU",
+      "width": 1024,
+      "height": 591,
+      "refs": {
+        "q10": 0.0227203369140625,
+        "q50": 1.89453125,
+        "q90": 2.8125,
+        "span80": 2.7897796630859375
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/SWJTU__train_26.npy",
+      "depth_map_sha256": "ee4081b58456d7030101dce310a6a8dc79e996a5c21cf4f6401ef8c2162546b7"
+    },
+    "SWJTU/val_1066_RGB": {
+      "dataset": "SWJTU",
+      "width": 1024,
+      "height": 591,
+      "refs": {
+        "q10": 0.1270751953125,
+        "q50": 0.9111328125,
+        "q90": 3.595703125,
+        "span80": 3.4686279296875
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/SWJTU__val_1066_RGB.npy",
+      "depth_map_sha256": "c554d5e6ecc0ece58f4a6eebf5cd40827aee7c205296d73811e4b16335fc03ca"
+    },
+    "Aguiar/aveleda_11_05_2021_286": {
+      "dataset": "Aguiar",
+      "width": 1024,
+      "height": 576,
+      "refs": {
+        "q10": 0.341064453125,
+        "q50": 1.9931640625,
+        "q90": 3.478515625,
+        "span80": 3.137451171875
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/Aguiar__aveleda_11_05_2021_286.npy",
+      "depth_map_sha256": "4a7947b3165843c0d7754aa65e877b62c8adc76c08fd5754f35b78aa3935dd44"
+    },
+    "SWJTU/train_608": {
+      "dataset": "SWJTU",
+      "width": 1024,
+      "height": 591,
+      "refs": {
+        "q10": 0.0008207798004150405,
+        "q50": 2.080078125,
+        "q90": 3.3958984375001364,
+        "span80": 3.3950776576997215
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/SWJTU__train_608.npy",
+      "depth_map_sha256": "8281171abd9daf18582626b5ba95e9bc0d2cc5d54a05819d89a8e4136f0c52fc"
+    },
+    "Aguiar/aveleda_11_05_2021_455": {
+      "dataset": "Aguiar",
+      "width": 1024,
+      "height": 576,
+      "refs": {
+        "q10": 0.480712890625,
+        "q50": 2.34375,
+        "q90": 3.162109375,
+        "span80": 2.681396484375
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/Aguiar__aveleda_11_05_2021_455.npy",
+      "depth_map_sha256": "78b15037343b920a7e95697c19cc408d369fe1b509e396689ae3019a7b0cd93f"
+    },
+    "SWJTU/train_24": {
+      "dataset": "SWJTU",
+      "width": 1024,
+      "height": 591,
+      "refs": {
+        "q10": 0.018147277832031294,
+        "q50": 1.787109375,
+        "q90": 2.72265625,
+        "span80": 2.704508972167969
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/SWJTU__train_24.npy",
+      "depth_map_sha256": "ead6b138b583e9ee150c3e75305e40f59cf6b075f63c6def2537c1113e46bbc8"
+    },
+    "SWJTU/train_214": {
+      "dataset": "SWJTU",
+      "width": 1024,
+      "height": 591,
+      "refs": {
+        "q10": 0.027252197265625,
+        "q50": 1.728515625,
+        "q90": 2.9296875,
+        "span80": 2.902435302734375
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/SWJTU__train_214.npy",
+      "depth_map_sha256": "747622de5e86bc467edb589807dc94d887e0ebc28a7dba50c619f772ba46ed77"
+    },
+    "SWJTU/val_542": {
+      "dataset": "SWJTU",
+      "width": 1024,
+      "height": 591,
+      "refs": {
+        "q10": 0.3095703125,
+        "q50": 1.7646484375,
+        "q90": 2.9453125,
+        "span80": 2.6357421875
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/SWJTU__val_542.npy",
+      "depth_map_sha256": "06d52247fbc60069aa0c534a7345660056fea9ee821d59ccbd982b01fb0137c8"
+    },
+    "Aguiar/aveleda_23_06_2021_850": {
+      "dataset": "Aguiar",
+      "width": 1024,
+      "height": 576,
+      "refs": {
+        "q10": 1.2763671875,
+        "q50": 2.09375,
+        "q90": 3.62109375,
+        "span80": 2.3447265625
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/Aguiar__aveleda_23_06_2021_850.npy",
+      "depth_map_sha256": "ba6adef6f05354d98460fbc9517967cf99247d44f92dfc0957f59f83f75ef9e1"
+    },
+    "SWJTU/train_1776": {
+      "dataset": "SWJTU",
+      "width": 1024,
+      "height": 591,
+      "refs": {
+        "q10": 0.12890625,
+        "q50": 1.7783203125,
+        "q90": 3.07421875,
+        "span80": 2.9453125
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/SWJTU__train_1776.npy",
+      "depth_map_sha256": "af1dced126af89032a6c6760a21d508b4f7d286f7169ed00b4e853bb2f2d77c4"
+    },
+    "SWJTU/val_400": {
+      "dataset": "SWJTU",
+      "width": 1024,
+      "height": 591,
+      "refs": {
+        "q10": 0.010706329345703147,
+        "q50": 2.033203125,
+        "q90": 3.015625,
+        "span80": 3.004918670654297
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/SWJTU__val_400.npy",
+      "depth_map_sha256": "6e8489b6d5ad21e9a9b6f73c97240acb040eea143b483ac90f52a5cde71c744b"
+    },
+    "SWJTU/train_792": {
+      "dataset": "SWJTU",
+      "width": 1024,
+      "height": 591,
+      "refs": {
+        "q10": 0.448486328125,
+        "q50": 1.810546875,
+        "q90": 3.00390625,
+        "span80": 2.555419921875
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/SWJTU__train_792.npy",
+      "depth_map_sha256": "14ce183f88efc0e8d054fc9b9597ad1631148b442a7a815866841dca248bc091"
+    },
+    "SWJTU/val_550": {
+      "dataset": "SWJTU",
+      "width": 1024,
+      "height": 591,
+      "refs": {
+        "q10": 0.46435546875,
+        "q50": 1.9833984375,
+        "q90": 2.900390625,
+        "span80": 2.43603515625
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/SWJTU__val_550.npy",
+      "depth_map_sha256": "73f640e05f086089baa2b7d1ef6413a7b4c747d96ca2025896777e1ef4efa56d"
+    },
+    "SWJTU/val_706": {
+      "dataset": "SWJTU",
+      "width": 1024,
+      "height": 591,
+      "refs": {
+        "q10": 0.2353515625,
+        "q50": 1.8974609375,
+        "q90": 2.97265625,
+        "span80": 2.7373046875
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/SWJTU__val_706.npy",
+      "depth_map_sha256": "45bc07231d3f5234fb08c3679f90bfb82b9b54d2bf3cec60d01318ff6ecc1080"
+    },
+    "SWJTU/train_302": {
+      "dataset": "SWJTU",
+      "width": 1024,
+      "height": 591,
+      "refs": {
+        "q10": 0.191162109375,
+        "q50": 2.015625,
+        "q90": 2.83203125,
+        "span80": 2.640869140625
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/SWJTU__train_302.npy",
+      "depth_map_sha256": "2c17a353baaf58b033598ffa313179e66a29fc0183ecb4228d9f74e18c8f7c95"
+    },
+    "SWJTU/train_908": {
+      "dataset": "SWJTU",
+      "width": 1024,
+      "height": 591,
+      "refs": {
+        "q10": 0.0362548828125,
+        "q50": 1.96875,
+        "q90": 3.08984375,
+        "span80": 3.0535888671875
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/SWJTU__train_908.npy",
+      "depth_map_sha256": "f66c6b8f972263779e2a0681c1202f157691e564936c2a80ed35dc3ad7e1f6b2"
+    },
+    "Aguiar/aveleda_11_05_2021_458": {
+      "dataset": "Aguiar",
+      "width": 1024,
+      "height": 576,
+      "refs": {
+        "q10": 0.90283203125,
+        "q50": 2.267578125,
+        "q90": 3.025390625,
+        "span80": 2.12255859375
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/Aguiar__aveleda_11_05_2021_458.npy",
+      "depth_map_sha256": "c4ec1b26193b34d584e3e45e4aa19a72c3f157e70358a70eb59f39a6d4d6e558"
+    },
+    "Aguiar/aveleda_23_06_2021_838": {
+      "dataset": "Aguiar",
+      "width": 1024,
+      "height": 576,
+      "refs": {
+        "q10": 0.89111328125,
+        "q50": 1.91796875,
+        "q90": 4.38671875,
+        "span80": 3.49560546875
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/Aguiar__aveleda_23_06_2021_838.npy",
+      "depth_map_sha256": "db0312957eaab3a2c5c1ae25ed32a5824f5a96814b75adff2f3b7261d3d75a37"
+    },
+    "SWJTU/train_963_RGB": {
+      "dataset": "SWJTU",
+      "width": 1024,
+      "height": 591,
+      "refs": {
+        "q10": 0.09979248046875,
+        "q50": 1.8056640625,
+        "q90": 3.267578125,
+        "span80": 3.16778564453125
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/SWJTU__train_963_RGB.npy",
+      "depth_map_sha256": "1022bcb007b9f1ea8ad926746ff080e281ff4255525bca6b69d4d0065ed51cdb"
+    },
+    "SWJTU/train_104": {
+      "dataset": "SWJTU",
+      "width": 1024,
+      "height": 591,
+      "refs": {
+        "q10": 0.269287109375,
+        "q50": 2.203125,
+        "q90": 3.32421875,
+        "span80": 3.054931640625
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/SWJTU__train_104.npy",
+      "depth_map_sha256": "dba7a116d32eeb6aa44bde3714372004d73fbb5ae5343461a503476ea7e4f6f0"
+    },
+    "Aguiar/aveleda_11_05_2021_287": {
+      "dataset": "Aguiar",
+      "width": 1024,
+      "height": 576,
+      "refs": {
+        "q10": 0.299072265625,
+        "q50": 2.318359375,
+        "q90": 3.57421875,
+        "span80": 3.275146484375
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/Aguiar__aveleda_11_05_2021_287.npy",
+      "depth_map_sha256": "1b0987a1321c9d932f564dd228cfeffcc19ff835a1b5b1d81a73a69b31c44e30"
+    },
+    "SWJTU/train_50": {
+      "dataset": "SWJTU",
+      "width": 1024,
+      "height": 591,
+      "refs": {
+        "q10": 0.040496826171875,
+        "q50": 2.001953125,
+        "q90": 3.033203125,
+        "span80": 2.992706298828125
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/SWJTU__train_50.npy",
+      "depth_map_sha256": "122e36fe11d127bd810a186d245b5dbeb9845dab4ede8469e3a83fac4384c146"
+    },
+    "Aguiar/aveleda_11_05_2021_72": {
+      "dataset": "Aguiar",
+      "width": 1024,
+      "height": 576,
+      "refs": {
+        "q10": 0.33837890625,
+        "q50": 2.3125,
+        "q90": 3.3203125,
+        "span80": 2.98193359375
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/Aguiar__aveleda_11_05_2021_72.npy",
+      "depth_map_sha256": "a4ee9872b0379fb9cd111fba49416e8fe7af71110cf10e9dbafdd55c0798d8ae"
+    },
+    "Aguiar/aveleda_11_05_2021_503": {
+      "dataset": "Aguiar",
+      "width": 1024,
+      "height": 576,
+      "refs": {
+        "q10": 0.5509277343750014,
+        "q50": 2.45703125,
+        "q90": 3.359375,
+        "span80": 2.8084472656249986
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/Aguiar__aveleda_11_05_2021_503.npy",
+      "depth_map_sha256": "e86d08c3f22dd6ccc0d5b2a0315f9684205afc02ff16332f7ded45c5843019ec"
+    },
+    "Aguiar/aveleda_23_06_2021_112": {
+      "dataset": "Aguiar",
+      "width": 1024,
+      "height": 576,
+      "refs": {
+        "q10": 0.1270751953125,
+        "q50": 2.236328125,
+        "q90": 3.21484375,
+        "span80": 3.0877685546875
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/Aguiar__aveleda_23_06_2021_112.npy",
+      "depth_map_sha256": "59c95aaa39533751ce40ddfa25f387877a21fb7cc4d9932c5c1c95d18634cf94"
+    },
+    "Aguiar/aveleda_11_05_2021_rpi_cam_205": {
+      "dataset": "Aguiar",
+      "width": 1024,
+      "height": 576,
+      "refs": {
+        "q10": 0.06341552734375,
+        "q50": 2.39453125,
+        "q90": 4.08203125,
+        "span80": 4.01861572265625
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/Aguiar__aveleda_11_05_2021_rpi_cam_205.npy",
+      "depth_map_sha256": "7b0dce334a2f418381e759ff83e2c7563b491df49cf361179099f2060f033ad9"
+    },
+    "Aguiar/aveleda_11_05_2021_353": {
+      "dataset": "Aguiar",
+      "width": 1024,
+      "height": 576,
+      "refs": {
+        "q10": 0.34716796875,
+        "q50": 2.365234375,
+        "q90": 3.52734375,
+        "span80": 3.18017578125
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/Aguiar__aveleda_11_05_2021_353.npy",
+      "depth_map_sha256": "d69d39c83360c3c49fda26527ae44b53c1af1895f52e0d21d915070842f702f0"
+    },
+    "SWJTU/train_108": {
+      "dataset": "SWJTU",
+      "width": 1024,
+      "height": 591,
+      "refs": {
+        "q10": 0.2749755859375007,
+        "q50": 1.7509765625,
+        "q90": 2.8203125,
+        "span80": 2.5453369140624993
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/SWJTU__train_108.npy",
+      "depth_map_sha256": "ed3aa4f7570a9282d4d67ab96d9f84f2106761d72516f62f3c8604a2053bedb0"
+    },
+    "SWJTU/val_74": {
+      "dataset": "SWJTU",
+      "width": 1024,
+      "height": 591,
+      "refs": {
+        "q10": 0.013204956054687633,
+        "q50": 1.6572265625,
+        "q90": 2.54296875,
+        "span80": 2.529763793945312
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/SWJTU__val_74.npy",
+      "depth_map_sha256": "6b9622d7e2acd9d79a41e19991fdcb4b8476febe4b94866f80fbe302b74aba1f"
+    },
+    "SWJTU/val_102": {
+      "dataset": "SWJTU",
+      "width": 1024,
+      "height": 591,
+      "refs": {
+        "q10": 0.33056640625,
+        "q50": 2.306640625,
+        "q90": 3.375,
+        "span80": 3.04443359375
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/SWJTU__val_102.npy",
+      "depth_map_sha256": "681564b4172e19799a7de7e15c746ef37b24baf7712d013499e3a3198889e0b5"
+    },
+    "Aguiar/aveleda_11_05_2021_349": {
+      "dataset": "Aguiar",
+      "width": 1024,
+      "height": 576,
+      "refs": {
+        "q10": 0.0,
+        "q50": 2.384765625,
+        "q90": 2.974609375,
+        "span80": 2.974609375
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/Aguiar__aveleda_11_05_2021_349.npy",
+      "depth_map_sha256": "cc28e070489a2a9069ed9f2ec18d1f9d869abc1470195df1489c196f805ac555"
+    },
+    "Aguiar/aveleda_11_05_2021_247": {
+      "dataset": "Aguiar",
+      "width": 1024,
+      "height": 576,
+      "refs": {
+        "q10": 0.703125,
+        "q50": 2.388671875,
+        "q90": 3.109375,
+        "span80": 2.40625
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/Aguiar__aveleda_11_05_2021_247.npy",
+      "depth_map_sha256": "f2af061b0a88a4f36cb3b5b81b2e2e11c0c0a3e0b8aa19af934a807b440b4cb4"
+    },
+    "Aguiar/aveleda_11_05_2021_285": {
+      "dataset": "Aguiar",
+      "width": 1024,
+      "height": 576,
+      "refs": {
+        "q10": 0.2919921875,
+        "q50": 2.0234375,
+        "q90": 3.5859375,
+        "span80": 3.2939453125
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/Aguiar__aveleda_11_05_2021_285.npy",
+      "depth_map_sha256": "56f3d4a78d71ff9e27de6321d66ac76afde673c626f41f37fa006bb06be69357"
+    },
+    "Aguiar/aveleda_11_05_2021_328": {
+      "dataset": "Aguiar",
+      "width": 1024,
+      "height": 576,
+      "refs": {
+        "q10": 0.375244140625,
+        "q50": 2.373046875,
+        "q90": 3.236328125,
+        "span80": 2.861083984375
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/Aguiar__aveleda_11_05_2021_328.npy",
+      "depth_map_sha256": "028ee7785a46a98f1caac15fabedfbc18bdbcbc701f4598a465d5d75e2b9e8a2"
+    },
+    "Aguiar/aveleda_11_05_2021_44": {
+      "dataset": "Aguiar",
+      "width": 1024,
+      "height": 576,
+      "refs": {
+        "q10": 0.307861328125,
+        "q50": 2.599609375,
+        "q90": 3.3125,
+        "span80": 3.004638671875
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/Aguiar__aveleda_11_05_2021_44.npy",
+      "depth_map_sha256": "363809743eb0f3bb365a1bfbad84a69908d478ae8c36e22835d5c31b6bc43ee8"
+    },
+    "Aguiar/aveleda_23_06_2021_92": {
+      "dataset": "Aguiar",
+      "width": 1024,
+      "height": 576,
+      "refs": {
+        "q10": 0.10853881835937518,
+        "q50": 2.43359375,
+        "q90": 3.455078125,
+        "span80": 3.346539306640625
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/Aguiar__aveleda_23_06_2021_92.npy",
+      "depth_map_sha256": "5be59ffbcd68e858191846381ba081086824e598d4d3f8e08eb5f44fbec39d54"
+    },
+    "Aguiar/aveleda_11_05_2021_27": {
+      "dataset": "Aguiar",
+      "width": 1024,
+      "height": 576,
+      "refs": {
+        "q10": 0.29345703125,
+        "q50": 2.328125,
+        "q90": 3.439453125,
+        "span80": 3.14599609375
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/Aguiar__aveleda_11_05_2021_27.npy",
+      "depth_map_sha256": "18e65edc160f5ed1ceb3cbceeba7fdb28c0a989bb17e6be3f9f5239588c1de32"
+    },
+    "Aguiar/aveleda_11_05_2021_284": {
+      "dataset": "Aguiar",
+      "width": 1024,
+      "height": 576,
+      "refs": {
+        "q10": 0.41357421875,
+        "q50": 2.263671875,
+        "q90": 3.275390625,
+        "span80": 2.86181640625
+      },
+      "depth_map_rel_path": "<DATA_ROOT>/_depth_cache/k10_depth_v2_small/Aguiar__aveleda_11_05_2021_284.npy",
+      "depth_map_sha256": "21d512db5257c5e205270d2ef2b60e61e6ec69873e07c1f3778ac10def351410"
+    }
+  },
+  "boxes_150": [
+    {
+      "batch": 1,
+      "sample_id": "sample_001",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_128",
+      "box_xyxy": [
+        831.18,
+        576.23,
+        893.54,
+        590.1800000000001
+      ],
+      "d_core50_med": 1.26220703125,
+      "z_img": -0.13315421328283786,
+      "norm_area": 0.0014374504282994973
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_002",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_652",
+      "box_xyxy": [
+        54.55,
+        417.75,
+        178.76999999999998,
+        590.1800000000001
+      ],
+      "d_core50_med": 3.1484375,
+      "z_img": 0.43796358732299395,
+      "norm_area": 0.035392962470917944
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_003",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_244",
+      "box_xyxy": [
+        760.21,
+        496.99,
+        792.36,
+        543.26
+      ],
+      "d_core50_med": 0.3662109375,
+      "z_img": -0.5027725211431403,
+      "norm_area": 0.002458063167565564
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_004",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_244",
+      "box_xyxy": [
+        2.89,
+        456.26,
+        58.45,
+        556.57
+      ],
+      "d_core50_med": 1.173828125,
+      "z_img": -0.21139699557525168,
+      "norm_area": 0.00920913903870559
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_005",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_904",
+      "box_xyxy": [
+        27.82,
+        354.76,
+        170.79,
+        581.28
+      ],
+      "d_core50_med": 2.767578125,
+      "z_img": 0.31710768448452287,
+      "norm_area": 0.05351358330689509
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_006",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_392",
+      "box_xyxy": [
+        423.0,
+        372.39,
+        524.29,
+        580.15
+      ],
+      "d_core50_med": 2.55078125,
+      "z_img": 0.2443503635333058,
+      "norm_area": 0.034772912700930615
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_007",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_856",
+      "box_xyxy": [
+        647.03,
+        426.16,
+        742.48,
+        590.1800000000001
+      ],
+      "d_core50_med": 2.9609375,
+      "z_img": 0.3805594280955537,
+      "norm_area": 0.025869337259412033
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_008",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_630",
+      "box_xyxy": [
+        540.93,
+        298.61,
+        618.93,
+        483.04
+      ],
+      "d_core50_med": 2.892578125,
+      "z_img": 0.308835027365129,
+      "norm_area": 0.023770522684010153
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_009",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_26",
+      "box_xyxy": [
+        599.04,
+        451.12,
+        700.98,
+        590.1800000000001
+      ],
+      "d_core50_med": 2.611328125,
+      "z_img": 0.25693673392367816,
+      "norm_area": 0.023423911405456875
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_010",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_1066_RGB",
+      "box_xyxy": [
+        2.58,
+        0.18,
+        114.67,
+        181.20000000000002
+      ],
+      "d_core50_med": 4.109375,
+      "z_img": 0.922048213971494,
+      "norm_area": 0.033527872184327415
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_011",
+      "dataset": "Aguiar",
+      "img_id": "Aguiar/aveleda_11_05_2021_286",
+      "box_xyxy": [
+        830.4,
+        72.8,
+        847.1999999999999,
+        92.0
+      ],
+      "d_core50_med": 2.564453125,
+      "z_img": 0.18208699712084664,
+      "norm_area": 0.0005468749999999985
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_012",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_608",
+      "box_xyxy": [
+        23.85,
+        517.02,
+        53.73,
+        556.53
+      ],
+      "d_core50_med": 0.4783935546875,
+      "z_img": -0.471766696316954,
+      "norm_area": 0.0019507435755076136
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_013",
+      "dataset": "Aguiar",
+      "img_id": "Aguiar/aveleda_11_05_2021_455",
+      "box_xyxy": [
+        502.4,
+        180.0,
+        536.8,
+        203.2
+      ],
+      "d_core50_med": 2.2275390625,
+      "z_img": -0.043339706819630335,
+      "norm_area": 0.0013530815972222208
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_014",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_24",
+      "box_xyxy": [
+        92.05,
+        389.56,
+        134.58,
+        464.62
+      ],
+      "d_core50_med": 0.8046875,
+      "z_img": -0.36325332439643493,
+      "norm_area": 0.005274927625317261
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_015",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_214",
+      "box_xyxy": [
+        0.0,
+        409.72,
+        83.79,
+        589.89
+      ],
+      "d_core50_med": 2.564453125,
+      "z_img": 0.288012449136236,
+      "norm_area": 0.024945213852315986
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_016",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_542",
+      "box_xyxy": [
+        92.65,
+        548.23,
+        236.47,
+        590.03
+      ],
+      "d_core50_med": 3.26953125,
+      "z_img": 0.5709522045201927,
+      "norm_area": 0.009933633407360394
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_017",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_542",
+      "box_xyxy": [
+        920.73,
+        401.03,
+        1023.07,
+        548.54
+      ],
+      "d_core50_med": 2.076171875,
+      "z_img": 0.11819192293442016,
+      "norm_area": 0.02494476621986041
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_018",
+      "dataset": "Aguiar",
+      "img_id": "Aguiar/aveleda_23_06_2021_850",
+      "box_xyxy": [
+        147.2,
+        146.4,
+        231.2,
+        268.8
+      ],
+      "d_core50_med": 1.6484375,
+      "z_img": -0.18992086630570595,
+      "norm_area": 0.017431640625
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_019",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_1776",
+      "box_xyxy": [
+        616.18,
+        337.52,
+        726.43,
+        568.24
+      ],
+      "d_core50_med": 2.748046875,
+      "z_img": 0.3292440318302387,
+      "norm_area": 0.042031646573604066
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_020",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_400",
+      "box_xyxy": [
+        947.68,
+        175.68,
+        1022.77,
+        405.27
+      ],
+      "d_core50_med": 2.927734375,
+      "z_img": 0.2976890052752153,
+      "norm_area": 0.028487060299016508
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_021",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_792",
+      "box_xyxy": [
+        563.35,
+        408.21,
+        676.79,
+        588.9
+      ],
+      "d_core50_med": 2.419921875,
+      "z_img": 0.23846374319289196,
+      "norm_area": 0.03386982074873095
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_022",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_550",
+      "box_xyxy": [
+        284.47,
+        441.45,
+        364.61,
+        495.21
+      ],
+      "d_core50_med": 1.19921875,
+      "z_img": -0.3219081980356785,
+      "norm_area": 0.007119035532994921
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_023",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_706",
+      "box_xyxy": [
+        876.58,
+        346.44,
+        990.46,
+        525.5
+      ],
+      "d_core50_med": 2.15234375,
+      "z_img": 0.09311452015697468,
+      "norm_area": 0.033694467798223354
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_024",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_1776",
+      "box_xyxy": [
+        364.64,
+        274.46,
+        505.62,
+        492.5
+      ],
+      "d_core50_med": 2.578125,
+      "z_img": 0.27155172413793105,
+      "norm_area": 0.05079327807741118
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_025",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_652",
+      "box_xyxy": [
+        170.98,
+        388.86,
+        305.28999999999996,
+        589.71
+      ],
+      "d_core50_med": 3.15234375,
+      "z_img": 0.4393122049898854,
+      "norm_area": 0.04457514326221446
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_026",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_302",
+      "box_xyxy": [
+        941.11,
+        569.62,
+        1021.54,
+        590.18
+      ],
+      "d_core50_med": 3.212890625,
+      "z_img": 0.45336045114172135,
+      "norm_area": 0.002732459549492377
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_027",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_608",
+      "box_xyxy": [
+        173.93,
+        278.95,
+        308.32,
+        494.33
+      ],
+      "d_core50_med": 2.958984375,
+      "z_img": 0.2588766262847396,
+      "norm_area": 0.04782829387425972
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_028",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_908",
+      "box_xyxy": [
+        811.4,
+        226.96,
+        960.0699999999999,
+        447.6
+      ],
+      "d_core50_med": 2.484375,
+      "z_img": 0.16885868478912652,
+      "norm_area": 0.05420260416666665
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_029",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_904",
+      "box_xyxy": [
+        141.56,
+        454.45,
+        294.75,
+        590.18
+      ],
+      "d_core50_med": 3.146484375,
+      "z_img": 0.4464849521816784,
+      "norm_area": 0.034357284230911576
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_030",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_856",
+      "box_xyxy": [
+        548.57,
+        353.46,
+        683.2,
+        555.15
+      ],
+      "d_core50_med": 2.947265625,
+      "z_img": 0.37597042551731275,
+      "norm_area": 0.0448682131384835
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_031",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_1066_RGB",
+      "box_xyxy": [
+        602.26,
+        0.0,
+        697.68,
+        135.21
+      ],
+      "d_core50_med": 4.03515625,
+      "z_img": 0.9006510645785677,
+      "norm_area": 0.021318703402601513
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_032",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_128",
+      "box_xyxy": [
+        418.86,
+        225.32,
+        526.25,
+        420.88
+      ],
+      "d_core50_med": 2.41796875,
+      "z_img": 0.2714363166792638,
+      "norm_area": 0.03470215405562606
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_033",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_26",
+      "box_xyxy": [
+        0.46,
+        336.21,
+        104.46,
+        545.3199999999999
+      ],
+      "d_core50_med": 2.29296875,
+      "z_img": 0.14282041885675842,
+      "norm_area": 0.03593525274957698
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_034",
+      "dataset": "Aguiar",
+      "img_id": "Aguiar/aveleda_11_05_2021_458",
+      "box_xyxy": [
+        571.22,
+        0.0,
+        608.23,
+        18.84
+      ],
+      "d_core50_med": 2.318359375,
+      "z_img": 0.0239245456636761,
+      "norm_area": 0.0011821634928385414
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_035",
+      "dataset": "Aguiar",
+      "img_id": "Aguiar/aveleda_23_06_2021_838",
+      "box_xyxy": [
+        825.6,
+        465.6,
+        911.2,
+        558.4
+      ],
+      "d_core50_med": 1.78515625,
+      "z_img": -0.037994133258835036,
+      "norm_area": 0.013467881944444442
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_036",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_792",
+      "box_xyxy": [
+        727.45,
+        402.15,
+        867.32,
+        590.01
+      ],
+      "d_core50_med": 2.638671875,
+      "z_img": 0.3240661125441865,
+      "norm_area": 0.0434181640625
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_037",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_24",
+      "box_xyxy": [
+        646.41,
+        456.46,
+        751.39,
+        590.18
+      ],
+      "d_core50_med": 2.814453125,
+      "z_img": 0.37986331736088425,
+      "norm_area": 0.02319612811971235
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_038",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_963_RGB",
+      "box_xyxy": [
+        444.92,
+        326.14,
+        558.5600000000001,
+        547.81
+      ],
+      "d_core50_med": 2.623046875,
+      "z_img": 0.25802971041020406,
+      "norm_area": 0.04162466092956854
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_039",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_392",
+      "box_xyxy": [
+        661.28,
+        420.16,
+        758.86,
+        590.1800000000001
+      ],
+      "d_core50_med": 2.201171875,
+      "z_img": 0.11608433692784616,
+      "norm_area": 0.027414061839044008
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_040",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_244",
+      "box_xyxy": [
+        533.19,
+        397.65,
+        657.6700000000001,
+        590.17
+      ],
+      "d_core50_med": 2.875,
+      "z_img": 0.4023589482448957,
+      "norm_area": 0.03959934433164129
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_041",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_104",
+      "box_xyxy": [
+        685.24,
+        431.12,
+        836.78,
+        589.37
+      ],
+      "d_core50_med": 3.396484375,
+      "z_img": 0.3906337409094542,
+      "norm_area": 0.03962630373572334
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_042",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_400",
+      "box_xyxy": [
+        280.81,
+        283.47,
+        403.12,
+        589.8800000000001
+      ],
+      "d_core50_med": 2.701171875,
+      "z_img": 0.22229178996533544,
+      "norm_area": 0.06192663239609773
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_043",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_400",
+      "box_xyxy": [
+        516.8,
+        380.33,
+        573.39,
+        553.4
+      ],
+      "d_core50_med": 2.216796875,
+      "z_img": 0.06109774344076471,
+      "norm_area": 0.01618355954552666
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_044",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_630",
+      "box_xyxy": [
+        259.66,
+        355.36,
+        376.49,
+        515.47
+      ],
+      "d_core50_med": 2.310546875,
+      "z_img": 0.07584050039093042,
+      "norm_area": 0.030909031468115477
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_045",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_24",
+      "box_xyxy": [
+        865.16,
+        329.89,
+        966.3499999999999,
+        472.15999999999997
+      ],
+      "d_core50_med": 2.33203125,
+      "z_img": 0.20148643639484162,
+      "norm_area": 0.02378830454869922
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_046",
+      "dataset": "Aguiar",
+      "img_id": "Aguiar/aveleda_11_05_2021_287",
+      "box_xyxy": [
+        343.14,
+        129.2,
+        374.4,
+        175.13
+      ],
+      "d_core50_med": 2.462890625,
+      "z_img": 0.0441297055534849,
+      "norm_area": 0.002434237670898437
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_047",
+      "dataset": "Aguiar",
+      "img_id": "Aguiar/aveleda_11_05_2021_287",
+      "box_xyxy": [
+        754.46,
+        90.36,
+        778.7800000000001,
+        116.75999999999999
+      ],
+      "d_core50_med": 3.083984375,
+      "z_img": 0.23376816995900113,
+      "norm_area": 0.0010885416666666686
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_048",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_50",
+      "box_xyxy": [
+        341.0,
+        428.21,
+        383.83,
+        476.51
+      ],
+      "d_core50_med": 0.373291015625,
+      "z_img": -0.5442104726456942,
+      "norm_area": 0.0034182810517131975
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_049",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_550",
+      "box_xyxy": [
+        532.3,
+        400.36,
+        629.4399999999999,
+        578.02
+      ],
+      "d_core50_med": 2.2890625,
+      "z_img": 0.12547604730406894,
+      "norm_area": 0.028516769114847705
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_050",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_963_RGB",
+      "box_xyxy": [
+        910.67,
+        273.12,
+        955.9399999999999,
+        468.07
+      ],
+      "d_core50_med": 2.828125,
+      "z_img": 0.32276834743068533,
+      "norm_area": 0.014582980548064712
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_051",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_652",
+      "box_xyxy": [
+        463.89,
+        487.46,
+        557.4,
+        589.72
+      ],
+      "d_core50_med": 2.697265625,
+      "z_img": 0.28219824679703304,
+      "norm_area": 0.015800702926713203
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_052",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_550",
+      "box_xyxy": [
+        277.69,
+        478.1,
+        399.28,
+        589.45
+      ],
+      "d_core50_med": 2.810546875,
+      "z_img": 0.3395470034074965,
+      "norm_area": 0.022371785275222083
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_053",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_908",
+      "box_xyxy": [
+        654.56,
+        341.78,
+        808.93,
+        577.36
+      ],
+      "d_core50_med": 3.029296875,
+      "z_img": 0.34731161303218067,
+      "norm_area": 0.06009161610353217
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_054",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_856",
+      "box_xyxy": [
+        71.67,
+        396.35,
+        233.08999999999997,
+        590.1800000000001
+      ],
+      "d_core50_med": 3.763671875,
+      "z_img": 0.6499994366179871,
+      "norm_area": 0.05170004263166244
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_055",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_214",
+      "box_xyxy": [
+        711.72,
+        418.29,
+        780.05,
+        532.65
+      ],
+      "d_core50_med": 1.3984375,
+      "z_img": -0.11372454183183152,
+      "norm_area": 0.012912137135152265
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_056",
+      "dataset": "Aguiar",
+      "img_id": "Aguiar/aveleda_11_05_2021_72",
+      "box_xyxy": [
+        588.22,
+        292.01,
+        613.37,
+        326.84
+      ],
+      "d_core50_med": 1.9130859375,
+      "z_img": -0.1339446536761094,
+      "norm_area": 0.001485145568847654
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_057",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_50",
+      "box_xyxy": [
+        778.56,
+        444.16,
+        953.9699999999999,
+        590.1800000000001
+      ],
+      "d_core50_med": 3.05078125,
+      "z_img": 0.35046142864426655,
+      "norm_area": 0.042323273913388325
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_058",
+      "dataset": "Aguiar",
+      "img_id": "Aguiar/aveleda_11_05_2021_455",
+      "box_xyxy": [
+        50.31,
+        366.13,
+        110.52,
+        525.82
+      ],
+      "d_core50_med": 3.904296875,
+      "z_img": 0.5819903487207503,
+      "norm_area": 0.016301362609863285
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_059",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_400",
+      "box_xyxy": [
+        732.69,
+        338.68,
+        873.45,
+        543.29
+      ],
+      "d_core50_med": 3.05859375,
+      "z_img": 0.3412373968766114,
+      "norm_area": 0.04759032558692892
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_060",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_908",
+      "box_xyxy": [
+        302.25,
+        440.1,
+        441.32,
+        589.4300000000001
+      ],
+      "d_core50_med": 2.884765625,
+      "z_img": 0.29998001199280433,
+      "norm_area": 0.03431571736860196
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_061",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_908",
+      "box_xyxy": [
+        118.67,
+        328.33,
+        276.75,
+        573.65
+      ],
+      "d_core50_med": 3.23046875,
+      "z_img": 0.41319208474915053,
+      "norm_area": 0.06407999153976311
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_062",
+      "dataset": "Aguiar",
+      "img_id": "Aguiar/aveleda_11_05_2021_503",
+      "box_xyxy": [
+        707.66,
+        304.45,
+        725.76,
+        324.15
+      ],
+      "d_core50_med": 2.251953125,
+      "z_img": -0.07302188918059012,
+      "norm_area": 0.0006045362684461809
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_063",
+      "dataset": "Aguiar",
+      "img_id": "Aguiar/aveleda_23_06_2021_112",
+      "box_xyxy": [
+        276.0,
+        120.8,
+        343.2,
+        165.6
+      ],
+      "d_core50_med": 2.3515625,
+      "z_img": 0.037319628385056335,
+      "norm_area": 0.005104166666666666
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_064",
+      "dataset": "Aguiar",
+      "img_id": "Aguiar/aveleda_11_05_2021_455",
+      "box_xyxy": [
+        654.4,
+        160.8,
+        693.6,
+        195.20000000000002
+      ],
+      "d_core50_med": 2.2783203125,
+      "z_img": -0.024401347537102797,
+      "norm_area": 0.0022862413194444475
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_065",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_1066_RGB",
+      "box_xyxy": [
+        136.14,
+        123.43,
+        232.17,
+        287.6
+      ],
+      "d_core50_med": 3.5234375,
+      "z_img": 0.7531233503431286,
+      "norm_area": 0.02605033361754442
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_066",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_244",
+      "box_xyxy": [
+        182.3,
+        341.75,
+        281.91,
+        512.94
+      ],
+      "d_core50_med": 2.541015625,
+      "z_img": 0.2818626607670022,
+      "norm_area": 0.028176944367332923
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_067",
+      "dataset": "Aguiar",
+      "img_id": "Aguiar/aveleda_11_05_2021_rpi_cam_205",
+      "box_xyxy": [
+        808.0,
+        0.53,
+        863.47,
+        67.2
+      ],
+      "d_core50_med": 2.98828125,
+      "z_img": 0.14774988229218874,
+      "norm_area": 0.006269980367024743
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_068",
+      "dataset": "Aguiar",
+      "img_id": "Aguiar/aveleda_11_05_2021_353",
+      "box_xyxy": [
+        636.22,
+        390.85,
+        762.38,
+        507.01
+      ],
+      "d_core50_med": 0.419677734375,
+      "z_img": -0.6117764471057884,
+      "norm_area": 0.024845963541666655
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_069",
+      "dataset": "Aguiar",
+      "img_id": "Aguiar/aveleda_23_06_2021_112",
+      "box_xyxy": [
+        72.97,
+        274.91,
+        124.12,
+        324.8
+      ],
+      "d_core50_med": 2.2978515625,
+      "z_img": 0.019924886341174144,
+      "norm_area": 0.0043264999389648435
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_070",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_50",
+      "box_xyxy": [
+        0.17,
+        493.17,
+        82.89,
+        590.1800000000001
+      ],
+      "d_core50_med": 2.3046875,
+      "z_img": 0.1011573956049559,
+      "norm_area": 0.013259879970389177
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_071",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_392",
+      "box_xyxy": [
+        721.08,
+        263.41,
+        846.47,
+        468.39
+      ],
+      "d_core50_med": 2.482421875,
+      "z_img": 0.21927041419704274,
+      "norm_area": 0.04247045890175549
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_072",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_652",
+      "box_xyxy": [
+        572.48,
+        450.69,
+        633.63,
+        586.38
+      ],
+      "d_core50_med": 1.2451171875,
+      "z_img": -0.2191503708698584,
+      "norm_area": 0.013710612805361672
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_073",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_856",
+      "box_xyxy": [
+        513.67,
+        456.78,
+        570.53,
+        543.23
+      ],
+      "d_core50_med": 1.654296875,
+      "z_img": -0.05801810402490354,
+      "norm_area": 0.00812240079050339
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_074",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_904",
+      "box_xyxy": [
+        639.51,
+        422.39,
+        743.39,
+        590.17
+      ],
+      "d_core50_med": 2.337890625,
+      "z_img": 0.1703911953434187,
+      "norm_area": 0.028799483132402704
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_075",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_108",
+      "box_xyxy": [
+        869.52,
+        348.41,
+        1023.18,
+        590.1800000000001
+      ],
+      "d_core50_med": 2.482421875,
+      "z_img": 0.28736679551492955,
+      "norm_area": 0.0613869140625
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_076",
+      "dataset": "Aguiar",
+      "img_id": "Aguiar/aveleda_23_06_2021_850",
+      "box_xyxy": [
+        315.2,
+        96.0,
+        412.79999999999995,
+        181.6
+      ],
+      "d_core50_med": 1.7763671875,
+      "z_img": -0.13536026655560182,
+      "norm_area": 0.014164496527777772
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_077",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_550",
+      "box_xyxy": [
+        835.14,
+        440.6,
+        959.02,
+        590.1800000000001
+      ],
+      "d_core50_med": 2.416015625,
+      "z_img": 0.17759069953898576,
+      "norm_area": 0.03061873810279189
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_078",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_24",
+      "box_xyxy": [
+        310.11,
+        334.02,
+        443.53,
+        555.4399999999999
+      ],
+      "d_core50_med": 2.41796875,
+      "z_img": 0.2332620751094403,
+      "norm_area": 0.04881466859665819
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_079",
+      "dataset": "Aguiar",
+      "img_id": "Aguiar/aveleda_23_06_2021_112",
+      "box_xyxy": [
+        982.4,
+        104.8,
+        1013.6,
+        187.2
+      ],
+      "d_core50_med": 2.6689453125,
+      "z_img": 0.140106740462542,
+      "norm_area": 0.004358723958333339
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_080",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_706",
+      "box_xyxy": [
+        0.0,
+        330.38,
+        103.37,
+        563.78
+      ],
+      "d_core50_med": 3.1982421875,
+      "z_img": 0.47520513735283626,
+      "norm_area": 0.03986648358185279
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_081",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_630",
+      "box_xyxy": [
+        421.06,
+        167.54,
+        576.05,
+        472.9
+      ],
+      "d_core50_med": 3.13671875,
+      "z_img": 0.4065676309616888,
+      "norm_area": 0.07820389567470387
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_082",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_904",
+      "box_xyxy": [
+        348.28,
+        361.1,
+        465.18999999999994,
+        460.09000000000003
+      ],
+      "d_core50_med": 2.517578125,
+      "z_img": 0.23174536352969863,
+      "norm_area": 0.0191229789617703
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_083",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_792",
+      "box_xyxy": [
+        862.44,
+        391.84,
+        996.0,
+        590.16
+      ],
+      "d_core50_med": 2.36328125,
+      "z_img": 0.21629884398586033,
+      "norm_area": 0.04376787753807104
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_084",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_652",
+      "box_xyxy": [
+        965.26,
+        348.47,
+        1023.18,
+        522.0500000000001
+      ],
+      "d_core50_med": 2.267578125,
+      "z_img": 0.13385030343897505,
+      "norm_area": 0.016612722081218265
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_085",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_104",
+      "box_xyxy": [
+        346.0,
+        483.99,
+        422.9,
+        590.36
+      ],
+      "d_core50_med": 0.58349609375,
+      "z_img": -0.5301686246303844,
+      "norm_area": 0.013516307437076986
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_086",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_302",
+      "box_xyxy": [
+        730.12,
+        354.91,
+        870.9300000000001,
+        587.8
+      ],
+      "d_core50_med": 2.908203125,
+      "z_img": 0.33798650272718866,
+      "norm_area": 0.05418722388562818
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_087",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_542",
+      "box_xyxy": [
+        754.51,
+        464.33,
+        868.96,
+        590.18
+      ],
+      "d_core50_med": 2.50390625,
+      "z_img": 0.2804742497221193,
+      "norm_area": 0.023800253311389595
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_088",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_108",
+      "box_xyxy": [
+        290.47,
+        272.3,
+        443.16,
+        533.76
+      ],
+      "d_core50_med": 2.55859375,
+      "z_img": 0.3172928436459903,
+      "norm_area": 0.06596725524799069
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_089",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_963_RGB",
+      "box_xyxy": [
+        576.48,
+        319.55,
+        756.99,
+        568.22
+      ],
+      "d_core50_med": 2.759765625,
+      "z_img": 0.3011888017571916,
+      "norm_area": 0.07417152750237944
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_090",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_652",
+      "box_xyxy": [
+        848.77,
+        274.13,
+        977.27,
+        478.95
+      ],
+      "d_core50_med": 2.296875,
+      "z_img": 0.14396493594066082,
+      "norm_area": 0.04348986423963621
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_091",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_108",
+      "box_xyxy": [
+        105.86,
+        400.97,
+        172.98,
+        509.51
+      ],
+      "d_core50_med": 1.0546875,
+      "z_img": -0.2735547733005938,
+      "norm_area": 0.01203799968274111
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_092",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_104",
+      "box_xyxy": [
+        205.67,
+        407.18,
+        339.58,
+        581.0699999999999
+      ],
+      "d_core50_med": 2.412109375,
+      "z_img": 0.06840885479101734,
+      "norm_area": 0.03847690933666453
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_093",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_74",
+      "box_xyxy": [
+        932.99,
+        528.33,
+        995.56,
+        590.96
+      ],
+      "d_core50_med": 1.8173828125,
+      "z_img": 0.06330877625148833,
+      "norm_area": 0.006475318415556253
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_094",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_74",
+      "box_xyxy": [
+        249.87,
+        389.28,
+        364.34000000000003,
+        552.63
+      ],
+      "d_core50_med": 2.0390625,
+      "z_img": 0.15093738728251183,
+      "norm_area": 0.030897503073445444
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_095",
+      "dataset": "Aguiar",
+      "img_id": "Aguiar/aveleda_23_06_2021_112",
+      "box_xyxy": [
+        372.8,
+        317.6,
+        456.8,
+        420.8
+      ],
+      "d_core50_med": 2.275390625,
+      "z_img": 0.012650721486459775,
+      "norm_area": 0.014697265624999999
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_096",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_400",
+      "box_xyxy": [
+        882.75,
+        366.11,
+        940.72,
+        507.81
+      ],
+      "d_core50_med": 1.19140625,
+      "z_img": -0.28013965343584674,
+      "norm_area": 0.013573308283100683
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_097",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_102",
+      "box_xyxy": [
+        671.22,
+        334.6,
+        722.68,
+        454.41
+      ],
+      "d_core50_med": 1.47119140625,
+      "z_img": -0.2744186046511628,
+      "norm_area": 0.010187682754335856
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_098",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_214",
+      "box_xyxy": [
+        390.95,
+        327.22,
+        542.06,
+        589.81
+      ],
+      "d_core50_med": 3.421875,
+      "z_img": 0.5834270873857865,
+      "norm_area": 0.06556679439641494
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_099",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_400",
+      "box_xyxy": [
+        371.01,
+        137.91,
+        488.48,
+        368.1
+      ],
+      "d_core50_med": 3.009765625,
+      "z_img": 0.32498799702534426,
+      "norm_area": 0.04468131890466372
+    },
+    {
+      "batch": 1,
+      "sample_id": "sample_100",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_50",
+      "box_xyxy": [
+        117.45,
+        441.6,
+        187.41,
+        552.93
+      ],
+      "d_core50_med": 0.55322265625,
+      "z_img": -0.4840870850966196,
+      "norm_area": 0.012869882217639584
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_001",
+      "dataset": "Aguiar",
+      "img_id": "Aguiar/aveleda_23_06_2021_112",
+      "box_xyxy": [
+        111.2,
+        210.4,
+        166.4,
+        263.2
+      ],
+      "d_core50_med": 2.4453125,
+      "z_img": 0.06768135995255979,
+      "norm_area": 0.004941406249999999
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_002",
+      "dataset": "Aguiar",
+      "img_id": "Aguiar/aveleda_11_05_2021_287",
+      "box_xyxy": [
+        430.32,
+        94.68,
+        461.01,
+        123.86
+      ],
+      "d_core50_med": 3.0,
+      "z_img": 0.20812523294819232,
+      "norm_area": 0.001518307495117187
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_003",
+      "dataset": "Aguiar",
+      "img_id": "Aguiar/aveleda_11_05_2021_349",
+      "box_xyxy": [
+        893.63,
+        402.04,
+        920.38,
+        423.12
+      ],
+      "d_core50_med": 2.33984375,
+      "z_img": -0.015101772816808929,
+      "norm_area": 0.000956030951605902
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_004",
+      "dataset": "Aguiar",
+      "img_id": "Aguiar/aveleda_11_05_2021_247",
+      "box_xyxy": [
+        693.21,
+        347.92,
+        723.44,
+        378.28
+      ],
+      "d_core50_med": 2.212890625,
+      "z_img": -0.07305194805194805,
+      "norm_area": 0.0015560282389322905
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_005",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_1066_RGB",
+      "box_xyxy": [
+        943.73,
+        231.27,
+        1001.68,
+        311.62
+      ],
+      "d_core50_med": 2.24609375,
+      "z_img": 0.3848671476332923,
+      "norm_area": 0.007693994718961496
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_006",
+      "dataset": "Aguiar",
+      "img_id": "Aguiar/aveleda_11_05_2021_285",
+      "box_xyxy": [
+        632.85,
+        193.04,
+        661.54,
+        224.59
+      ],
+      "d_core50_med": 2.451171875,
+      "z_img": 0.1298547287281352,
+      "norm_area": 0.0015346433851453967
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_007",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_963_RGB",
+      "box_xyxy": [
+        508.05,
+        234.87,
+        564.62,
+        325.24
+      ],
+      "d_core50_med": 0.999267578125,
+      "z_img": -0.25456156914124967,
+      "norm_area": 0.008447399303352369
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_008",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_214",
+      "box_xyxy": [
+        794.96,
+        515.65,
+        817.73,
+        548.89
+      ],
+      "d_core50_med": 0.7080078125,
+      "z_img": -0.35160398288243766,
+      "norm_area": 0.0012506523635786796
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_009",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_128",
+      "box_xyxy": [
+        958.99,
+        506.81,
+        989.97,
+        562.15
+      ],
+      "d_core50_med": 0.44091796875,
+      "z_img": -0.42065791898467775,
+      "norm_area": 0.002832912304357022
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_010",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_542",
+      "box_xyxy": [
+        128.13,
+        400.86,
+        166.88,
+        455.57
+      ],
+      "d_core50_med": 1.29833984375,
+      "z_img": -0.17691737680622452,
+      "norm_area": 0.003503087490746615
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_011",
+      "dataset": "Aguiar",
+      "img_id": "Aguiar/aveleda_11_05_2021_328",
+      "box_xyxy": [
+        739.72,
+        273.54,
+        784.95,
+        305.97
+      ],
+      "d_core50_med": 2.1171875,
+      "z_img": -0.08942742554825497,
+      "norm_area": 0.0024868586222330743
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_012",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_214",
+      "box_xyxy": [
+        667.91,
+        450.66,
+        734.54,
+        570.2
+      ],
+      "d_core50_med": 1.6123046875,
+      "z_img": -0.040039113840201035,
+      "norm_area": 0.013161204195748732
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_013",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_856",
+      "box_xyxy": [
+        484.74,
+        483.17,
+        519.05,
+        536.55
+      ],
+      "d_core50_med": 1.5791015625,
+      "z_img": -0.0832576182052288,
+      "norm_area": 0.0030262991090312945
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_014",
+      "dataset": "Aguiar",
+      "img_id": "Aguiar/aveleda_11_05_2021_286",
+      "box_xyxy": [
+        845.1,
+        93.76,
+        872.38,
+        125.71
+      ],
+      "d_core50_med": 2.5703125,
+      "z_img": 0.18395455606567582,
+      "norm_area": 0.0014777221679687482
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_015",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_542",
+      "box_xyxy": [
+        0.03,
+        348.91,
+        58.97,
+        553.3
+      ],
+      "d_core50_med": 3.09375,
+      "z_img": 0.5042608373471656,
+      "norm_area": 0.01990592381821065
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_016",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_630",
+      "box_xyxy": [
+        0.34,
+        439.13,
+        141.48,
+        589.79
+      ],
+      "d_core50_med": 3.119140625,
+      "z_img": 0.3995308835027365,
+      "norm_area": 0.03513667314403552
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_017",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_26",
+      "box_xyxy": [
+        297.32,
+        389.09,
+        360.76,
+        452.56
+      ],
+      "d_core50_med": 1.572265625,
+      "z_img": -0.11551651525178991,
+      "norm_area": 0.006653409211082913
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_018",
+      "dataset": "Aguiar",
+      "img_id": "Aguiar/aveleda_11_05_2021_285",
+      "box_xyxy": [
+        717.63,
+        0.19,
+        744.23,
+        24.69
+      ],
+      "d_core50_med": 2.4375,
+      "z_img": 0.12570412096056924,
+      "norm_area": 0.0011049058702256953
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_019",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_302",
+      "box_xyxy": [
+        326.49,
+        473.99,
+        379.5,
+        552.66
+      ],
+      "d_core50_med": 1.2021484375,
+      "z_img": -0.30803365073495426,
+      "norm_area": 0.0068909566346763915
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_020",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_214",
+      "box_xyxy": [
+        89.37,
+        388.14,
+        140.32,
+        485.26
+      ],
+      "d_core50_med": 1.0771484375,
+      "z_img": -0.2244209153900344,
+      "norm_area": 0.00817646203468697
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_021",
+      "dataset": "Aguiar",
+      "img_id": "Aguiar/aveleda_11_05_2021_285",
+      "box_xyxy": [
+        844.61,
+        83.36,
+        873.42,
+        113.11
+      ],
+      "d_core50_med": 2.8203125,
+      "z_img": 0.24192113845241625,
+      "norm_area": 0.0014531411064995633
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_022",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_244",
+      "box_xyxy": [
+        184.78,
+        512.3,
+        241.75,
+        590.61
+      ],
+      "d_core50_med": 1.2939453125,
+      "z_img": -0.1680606114823251,
+      "norm_area": 0.007371841786960665
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_023",
+      "dataset": "Aguiar",
+      "img_id": "Aguiar/aveleda_11_05_2021_44",
+      "box_xyxy": [
+        289.51,
+        137.35,
+        313.22,
+        162.27
+      ],
+      "d_core50_med": 2.86328125,
+      "z_img": 0.0877549362151621,
+      "norm_area": 0.0010017449273003493
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_024",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_652",
+      "box_xyxy": [
+        425.3,
+        416.85,
+        486.89,
+        493.86
+      ],
+      "d_core50_med": 1.4970703125,
+      "z_img": -0.13216453135536074,
+      "norm_area": 0.00783736169495558
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_025",
+      "dataset": "Aguiar",
+      "img_id": "Aguiar/aveleda_11_05_2021_286",
+      "box_xyxy": [
+        488.49,
+        55.05,
+        513.03,
+        85.3
+      ],
+      "d_core50_med": 2.8017578125,
+      "z_img": 0.2577231343864291,
+      "norm_area": 0.0012585703531901023
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_026",
+      "dataset": "Aguiar",
+      "img_id": "Aguiar/aveleda_11_05_2021_247",
+      "box_xyxy": [
+        373.15,
+        181.62,
+        424.84,
+        213.28
+      ],
+      "d_core50_med": 0.0,
+      "z_img": -0.9926948051948052,
+      "norm_area": 0.0027745656331380204
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_027",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_1776",
+      "box_xyxy": [
+        927.5,
+        272.63,
+        984.79,
+        325.33
+      ],
+      "d_core50_med": 1.2626953125,
+      "z_img": -0.17506631299734748,
+      "norm_area": 0.004988867848456003
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_028",
+      "dataset": "Aguiar",
+      "img_id": "Aguiar/aveleda_11_05_2021_286",
+      "box_xyxy": [
+        466.76,
+        25.46,
+        500.85,
+        58.86
+      ],
+      "d_core50_med": 3.1279296875,
+      "z_img": 0.36168391564858765,
+      "norm_area": 0.0019304165310329877
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_029",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_400",
+      "box_xyxy": [
+        108.04,
+        488.18,
+        174.31,
+        581.07
+      ],
+      "d_core50_med": 1.931640625,
+      "z_img": -0.0337987516906358,
+      "norm_area": 0.010171816009676399
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_030",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_102",
+      "box_xyxy": [
+        770.05,
+        485.85,
+        830.24,
+        590.72
+      ],
+      "d_core50_med": 0.9365234375,
+      "z_img": -0.4500400962309543,
+      "norm_area": 0.010430092831271161
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_031",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_652",
+      "box_xyxy": [
+        834.62,
+        440.24,
+        861.53,
+        517.6
+      ],
+      "d_core50_med": 0.5244140625,
+      "z_img": -0.4679703304113284,
+      "norm_area": 0.0034398754758883216
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_032",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_550",
+      "box_xyxy": [
+        949.9,
+        484.04,
+        1001.91,
+        575.37
+      ],
+      "d_core50_med": 1.6708984375,
+      "z_img": -0.1282822208859491,
+      "norm_area": 0.007848973700560489
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_033",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_550",
+      "box_xyxy": [
+        0.23,
+        470.55,
+        148.10999999999999,
+        590.13
+      ],
+      "d_core50_med": 3.228515625,
+      "z_img": 0.5111244738424534,
+      "norm_area": 0.029220023001269035
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_034",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_128",
+      "box_xyxy": [
+        94.2,
+        387.84,
+        182.45,
+        480.83
+      ],
+      "d_core50_med": 0.90283203125,
+      "z_img": -0.25895845073619944,
+      "norm_area": 0.013560119732180626
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_035",
+      "dataset": "Aguiar",
+      "img_id": "Aguiar/aveleda_23_06_2021_112",
+      "box_xyxy": [
+        208.8,
+        232.0,
+        251.20000000000002,
+        289.6
+      ],
+      "d_core50_med": 2.396484375,
+      "z_img": 0.05186795809448508,
+      "norm_area": 0.004140625000000002
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_036",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_214",
+      "box_xyxy": [
+        259.93,
+        439.02,
+        305.14,
+        548.68
+      ],
+      "d_core50_med": 1.5546875,
+      "z_img": -0.059890439189544405,
+      "norm_area": 0.00819210124524111
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_037",
+      "dataset": "Aguiar",
+      "img_id": "Aguiar/aveleda_23_06_2021_92",
+      "box_xyxy": [
+        12.8,
+        286.4,
+        70.4,
+        330.4
+      ],
+      "d_core50_med": 2.625,
+      "z_img": 0.057195279200871064,
+      "norm_area": 0.004296875000000001
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_038",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_550",
+      "box_xyxy": [
+        991.21,
+        461.14,
+        1023.64,
+        528.76
+      ],
+      "d_core50_med": 1.5556640625,
+      "z_img": -0.17558628983764282,
+      "norm_area": 0.0036235534977791827
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_039",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_400",
+      "box_xyxy": [
+        985.84,
+        481.86,
+        1019.56,
+        532.24
+      ],
+      "d_core50_med": 0.4403076171875,
+      "z_img": -0.5300960466479646,
+      "norm_area": 0.0028071026332487235
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_040",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_104",
+      "box_xyxy": [
+        437.33,
+        397.12,
+        514.61,
+        514.75
+      ],
+      "d_core50_med": 0.3240966796875,
+      "z_img": -0.6150803164708702,
+      "norm_area": 0.015020962880710665
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_041",
+      "dataset": "Aguiar",
+      "img_id": "Aguiar/aveleda_11_05_2021_72",
+      "box_xyxy": [
+        538.15,
+        248.49,
+        565.24,
+        269.35
+      ],
+      "d_core50_med": 2.107421875,
+      "z_img": -0.06877353856230554,
+      "norm_area": 0.0009580780029296893
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_042",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_244",
+      "box_xyxy": [
+        268.32,
+        423.48,
+        329.8,
+        533.85
+      ],
+      "d_core50_med": 0.9814453125,
+      "z_img": -0.280805675789126,
+      "norm_area": 0.011212371113578685
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_043",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_608",
+      "box_xyxy": [
+        164.07,
+        525.33,
+        189.99,
+        566.35
+      ],
+      "d_core50_med": 0.302734375,
+      "z_img": -0.5235060664869179,
+      "norm_area": 0.0017568845177664979
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_044",
+      "dataset": "Aguiar",
+      "img_id": "Aguiar/aveleda_11_05_2021_27",
+      "box_xyxy": [
+        337.29,
+        65.91,
+        359.63,
+        87.37
+      ],
+      "d_core50_med": 2.583984375,
+      "z_img": 0.08132857364581716,
+      "norm_area": 0.00081281263563368
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_045",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_104",
+      "box_xyxy": [
+        876.08,
+        423.9,
+        903.76,
+        460.42
+      ],
+      "d_core50_med": 1.1044921875,
+      "z_img": -0.3596259889714697,
+      "norm_area": 0.001670357445008459
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_046",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_24",
+      "box_xyxy": [
+        765.93,
+        462.03,
+        793.28,
+        499.08
+      ],
+      "d_core50_med": 0.2259521484375,
+      "z_img": -0.5772423913650604,
+      "norm_area": 0.001674395720970814
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_047",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_542",
+      "box_xyxy": [
+        448.43,
+        491.1,
+        474.44,
+        534.86
+      ],
+      "d_core50_med": 0.37890625,
+      "z_img": -0.5257502778806965,
+      "norm_area": 0.0018807463515228414
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_048",
+      "dataset": "Aguiar",
+      "img_id": "Aguiar/aveleda_11_05_2021_284",
+      "box_xyxy": [
+        2.73,
+        56.83,
+        24.48,
+        77.68
+      ],
+      "d_core50_med": 2.65234375,
+      "z_img": 0.13581300119433543,
+      "norm_area": 0.000768852233886719
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_049",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/train_1776",
+      "box_xyxy": [
+        0.36,
+        349.25,
+        47.19,
+        469.66
+      ],
+      "d_core50_med": 1.33203125,
+      "z_img": -0.15152519893899205,
+      "norm_area": 0.009317497323128174
+    },
+    {
+      "batch": 2,
+      "sample_id": "supp_050",
+      "dataset": "SWJTU",
+      "img_id": "SWJTU/val_74",
+      "box_xyxy": [
+        869.12,
+        516.58,
+        929.92,
+        590.78
+      ],
+      "d_core50_med": 1.8701171875,
+      "z_img": 0.08415434891966132,
+      "norm_area": 0.007454526226734336
+    }
+  ],
+  "swjtu_k10_clean_tsrc035_misses": [
+    {
+      "img_id": "SWJTU/train_104",
+      "box_xyxy": [
+        437.33,
+        397.12,
+        514.61,
+        514.75
+      ],
+      "conf": 0.91027,
+      "z_img": -0.6150803164708702
+    },
+    {
+      "img_id": "SWJTU/train_104",
+      "box_xyxy": [
+        888.57,
+        456.5,
+        980.95,
+        590.24
+      ],
+      "conf": 0.89147,
+      "z_img": -0.21513625829137697
+    },
+    {
+      "img_id": "SWJTU/train_104",
+      "box_xyxy": [
+        346.0,
+        483.99,
+        422.9,
+        590.36
+      ],
+      "conf": 0.88549,
+      "z_img": -0.5301686246303844
+    },
+    {
+      "img_id": "SWJTU/train_104",
+      "box_xyxy": [
+        967.09,
+        455.99,
+        1023.42,
+        578.63
+      ],
+      "conf": 0.7983,
+      "z_img": -0.23495564612802686
+    },
+    {
+      "img_id": "SWJTU/train_104",
+      "box_xyxy": [
+        344.68,
+        378.37,
+        393.31,
+        460.73
+      ],
+      "conf": 0.75143,
+      "z_img": -0.6315831535203389
+    },
+    {
+      "img_id": "SWJTU/train_104",
+      "box_xyxy": [
+        513.68,
+        410.56,
+        539.68,
+        465.23
+      ],
+      "conf": 0.71448,
+      "z_img": -0.6635898665387997
+    },
+    {
+      "img_id": "SWJTU/train_104",
+      "box_xyxy": [
+        846.62,
+        429.48,
+        880.34,
+        471.75
+      ],
+      "conf": 0.58007,
+      "z_img": -0.3580276512427076
+    },
+    {
+      "img_id": "SWJTU/train_104",
+      "box_xyxy": [
+        895.85,
+        412.74,
+        934.4,
+        461.0
+      ],
+      "conf": 0.56592,
+      "z_img": -0.3704946855270519
+    },
+    {
+      "img_id": "SWJTU/train_104",
+      "box_xyxy": [
+        396.58,
+        376.76,
+        428.75,
+        430.34
+      ],
+      "conf": 0.52019,
+      "z_img": -0.6247103012866618
+    },
+    {
+      "img_id": "SWJTU/train_104",
+      "box_xyxy": [
+        972.78,
+        425.75,
+        1001.33,
+        460.18
+      ],
+      "conf": 0.46573,
+      "z_img": -0.38280188603851995
+    },
+    {
+      "img_id": "SWJTU/train_104",
+      "box_xyxy": [
+        396.7,
+        435.01,
+        419.4,
+        476.87
+      ],
+      "conf": 0.45096,
+      "z_img": -0.662690801566371
+    },
+    {
+      "img_id": "SWJTU/train_104",
+      "box_xyxy": [
+        935.22,
+        404.08,
+        967.62,
+        458.21
+      ],
+      "conf": 0.39718,
+      "z_img": -0.45033165507871814
+    },
+    {
+      "img_id": "SWJTU/train_104",
+      "box_xyxy": [
+        876.08,
+        423.9,
+        903.76,
+        460.42
+      ],
+      "conf": 0.36345,
+      "z_img": -0.3596259889714697
+    },
+    {
+      "img_id": "SWJTU/train_108",
+      "box_xyxy": [
+        105.86,
+        400.97,
+        172.98,
+        509.51
+      ],
+      "conf": 0.70198,
+      "z_img": -0.2735547733005938
+    },
+    {
+      "img_id": "SWJTU/train_108",
+      "box_xyxy": [
+        500.14,
+        459.9,
+        576.35,
+        588.47
+      ],
+      "conf": 0.67042,
+      "z_img": -0.32093768284144
+    },
+    {
+      "img_id": "SWJTU/train_108",
+      "box_xyxy": [
+        601.77,
+        447.99,
+        641.77,
+        535.33
+      ],
+      "conf": 0.49274,
+      "z_img": -0.29081980106851346
+    },
+    {
+      "img_id": "SWJTU/train_108",
+      "box_xyxy": [
+        725.1,
+        337.38,
+        801.93,
+        444.89
+      ],
+      "conf": 0.44318,
+      "z_img": -0.21063333876861992
+    },
+    {
+      "img_id": "SWJTU/train_1776",
+      "box_xyxy": [
+        899.26,
+        306.28,
+        973.92,
+        421.26
+      ],
+      "conf": 0.89102,
+      "z_img": -0.1213527851458886
+    },
+    {
+      "img_id": "SWJTU/train_1776",
+      "box_xyxy": [
+        0.36,
+        349.25,
+        47.19,
+        469.66
+      ],
+      "conf": 0.88722,
+      "z_img": -0.15152519893899205
+    },
+    {
+      "img_id": "SWJTU/train_1776",
+      "box_xyxy": [
+        750.07,
+        279.49,
+        821.88,
+        358.98
+      ],
+      "conf": 0.85344,
+      "z_img": -0.31797082228116713
+    },
+    {
+      "img_id": "SWJTU/train_1776",
+      "box_xyxy": [
+        648.03,
+        238.07,
+        706.82,
+        337.65
+      ],
+      "conf": 0.77653,
+      "z_img": -0.20324933687002653
+    },
+    {
+      "img_id": "SWJTU/train_1776",
+      "box_xyxy": [
+        927.5,
+        272.63,
+        984.79,
+        325.33
+      ],
+      "conf": 0.69759,
+      "z_img": -0.17506631299734748
+    },
+    {
+      "img_id": "SWJTU/train_1776",
+      "box_xyxy": [
+        711.21,
+        285.6,
+        737.43,
+        322.86
+      ],
+      "conf": 0.61135,
+      "z_img": -0.33919098143236076
+    },
+    {
+      "img_id": "SWJTU/train_1776",
+      "box_xyxy": [
+        256.75,
+        310.8,
+        301.87,
+        363.91
+      ],
+      "conf": 0.5062,
+      "z_img": -0.40318302387267907
+    },
+    {
+      "img_id": "SWJTU/train_1776",
+      "box_xyxy": [
+        865.06,
+        274.85,
+        892.83,
+        307.57
+      ],
+      "conf": 0.47763,
+      "z_img": -0.4791942970822281
+    },
+    {
+      "img_id": "SWJTU/train_1776",
+      "box_xyxy": [
+        810.87,
+        282.31,
+        837.68,
+        322.23
+      ],
+      "conf": 0.46682,
+      "z_img": -0.36124005305039786
+    },
+    {
+      "img_id": "SWJTU/train_1776",
+      "box_xyxy": [
+        344.54,
+        305.42,
+        371.66,
+        359.8
+      ],
+      "conf": 0.4403,
+      "z_img": -0.4375
+    },
+    {
+      "img_id": "SWJTU/train_214",
+      "box_xyxy": [
+        813.84,
+        464.24,
+        899.64,
+        590.46
+      ],
+      "conf": 0.90428,
+      "z_img": -0.11002344727517428
+    },
+    {
+      "img_id": "SWJTU/train_214",
+      "box_xyxy": [
+        711.72,
+        418.29,
+        780.05,
+        532.65
+      ],
+      "conf": 0.90359,
+      "z_img": -0.11372454183183152
+    },
+    {
+      "img_id": "SWJTU/train_214",
+      "box_xyxy": [
+        667.91,
+        450.66,
+        734.54,
+        570.2
+      ],
+      "conf": 0.88885,
+      "z_img": -0.040039113840201035
+    },
+    {
+      "img_id": "SWJTU/train_214",
+      "box_xyxy": [
+        983.64,
+        431.74,
+        1023.71,
+        521.39
+      ],
+      "conf": 0.7374,
+      "z_img": -0.11742563638848875
+    },
+    {
+      "img_id": "SWJTU/train_214",
+      "box_xyxy": [
+        259.93,
+        439.02,
+        305.14,
+        548.68
+      ],
+      "conf": 0.62331,
+      "z_img": -0.059890439189544405
+    },
+    {
+      "img_id": "SWJTU/train_214",
+      "box_xyxy": [
+        35.66,
+        386.61,
+        86.58,
+        432.06
+      ],
+      "conf": 0.42117,
+      "z_img": -0.16587632876654715
+    },
+    {
+      "img_id": "SWJTU/train_214",
+      "box_xyxy": [
+        89.37,
+        388.14,
+        140.32,
+        485.26
+      ],
+      "conf": 0.41082,
+      "z_img": -0.2244209153900344
+    },
+    {
+      "img_id": "SWJTU/train_214",
+      "box_xyxy": [
+        794.96,
+        515.65,
+        817.73,
+        548.89
+      ],
+      "conf": 0.38667,
+      "z_img": -0.35160398288243766
+    },
+    {
+      "img_id": "SWJTU/train_214",
+      "box_xyxy": [
+        124.31,
+        496.57,
+        145.38,
+        526.87
+      ],
+      "conf": 0.37683,
+      "z_img": -0.3480711198965376
+    },
+    {
+      "img_id": "SWJTU/train_24",
+      "box_xyxy": [
+        469.18,
+        438.2,
+        537.93,
+        553.8
+      ],
+      "conf": 0.9039,
+      "z_img": -0.21520773493069106
+    },
+    {
+      "img_id": "SWJTU/train_24",
+      "box_xyxy": [
+        969.61,
+        499.44,
+        1023.77,
+        590.35
+      ],
+      "conf": 0.70837,
+      "z_img": -0.19011220208222962
+    },
+    {
+      "img_id": "SWJTU/train_24",
+      "box_xyxy": [
+        533.38,
+        391.63,
+        575.88,
+        476.57
+      ],
+      "conf": 0.67555,
+      "z_img": -0.25564945693108937
+    },
+    {
+      "img_id": "SWJTU/train_24",
+      "box_xyxy": [
+        650.56,
+        371.74,
+        692.71,
+        443.59
+      ],
+      "conf": 0.66953,
+      "z_img": -0.15237863110864366
+    },
+    {
+      "img_id": "SWJTU/train_24",
+      "box_xyxy": [
+        120.27,
+        422.63,
+        169.44,
+        496.53
+      ],
+      "conf": 0.66593,
+      "z_img": -0.2574548909489643
+    },
+    {
+      "img_id": "SWJTU/train_24",
+      "box_xyxy": [
+        411.66,
+        458.51,
+        454.71,
+        540.15
+      ],
+      "conf": 0.63103,
+      "z_img": -0.25889923816326427
+    },
+    {
+      "img_id": "SWJTU/train_24",
+      "box_xyxy": [
+        977.44,
+        412.46,
+        1023.58,
+        500.96
+      ],
+      "conf": 0.61872,
+      "z_img": -0.26828749505621385
+    },
+    {
+      "img_id": "SWJTU/train_24",
+      "box_xyxy": [
+        166.12,
+        414.57,
+        202.59,
+        498.97
+      ],
+      "conf": 0.6036,
+      "z_img": -0.13612972494776934
+    },
+    {
+      "img_id": "SWJTU/train_24",
+      "box_xyxy": [
+        768.1,
+        409.17,
+        806.68,
+        470.91
+      ],
+      "conf": 0.52531,
+      "z_img": -0.18993165868044212
+    },
+    {
+      "img_id": "SWJTU/train_24",
+      "box_xyxy": [
+        727.12,
+        400.17,
+        765.47,
+        452.69
+      ],
+      "conf": 0.51525,
+      "z_img": -0.22495707862721567
+    },
+    {
+      "img_id": "SWJTU/train_24",
+      "box_xyxy": [
+        895.84,
+        468.9,
+        928.92,
+        507.41
+      ],
+      "conf": 0.50603,
+      "z_img": -0.571893793087106
+    },
+    {
+      "img_id": "SWJTU/train_24",
+      "box_xyxy": [
+        92.05,
+        389.56,
+        134.58,
+        464.62
+      ],
+      "conf": 0.46747,
+      "z_img": -0.36325332439643493
+    },
+    {
+      "img_id": "SWJTU/train_24",
+      "box_xyxy": [
+        947.53,
+        431.68,
+        980.09,
+        478.92
+      ],
+      "conf": 0.41949,
+      "z_img": -0.46146893496883085
+    },
+    {
+      "img_id": "SWJTU/train_24",
+      "box_xyxy": [
+        765.93,
+        462.03,
+        793.28,
+        499.08
+      ],
+      "conf": 0.38245,
+      "z_img": -0.5772423913650604
+    },
+    {
+      "img_id": "SWJTU/train_24",
+      "box_xyxy": [
+        808.24,
+        427.07,
+        850.89,
+        488.09
+      ],
+      "conf": 0.3795,
+      "z_img": -0.4452200288079565
+    },
+    {
+      "img_id": "SWJTU/train_244",
+      "box_xyxy": [
+        442.92,
+        477.32,
+        500.56,
+        590.27
+      ],
+      "conf": 0.90802,
+      "z_img": -0.29031854059001233
+    },
+    {
+      "img_id": "SWJTU/train_244",
+      "box_xyxy": [
+        268.32,
+        423.48,
+        329.8,
+        533.85
+      ],
+      "conf": 0.88813,
+      "z_img": -0.280805675789126
+    },
+    {
+      "img_id": "SWJTU/train_244",
+      "box_xyxy": [
+        184.78,
+        512.3,
+        241.75,
+        590.61
+      ],
+      "conf": 0.8118,
+      "z_img": -0.1680606114823251
+    },
+    {
+      "img_id": "SWJTU/train_244",
+      "box_xyxy": [
+        2.89,
+        456.26,
+        58.45,
+        556.57
+      ],
+      "conf": 0.78813,
+      "z_img": -0.21139699557525168
+    },
+    {
+      "img_id": "SWJTU/train_244",
+      "box_xyxy": [
+        113.33,
+        533.58,
+        168.96,
+        584.88
+      ],
+      "conf": 0.55031,
+      "z_img": -0.059895815412987975
+    },
+    {
+      "img_id": "SWJTU/train_244",
+      "box_xyxy": [
+        388.01,
+        473.17,
+        412.13,
+        511.98
+      ],
+      "conf": 0.452,
+      "z_img": -0.48365870945987793
+    },
+    {
+      "img_id": "SWJTU/train_244",
+      "box_xyxy": [
+        760.21,
+        496.99,
+        792.36,
+        543.26
+      ],
+      "conf": 0.42387,
+      "z_img": -0.5027725211431403
+    },
+    {
+      "img_id": "SWJTU/train_244",
+      "box_xyxy": [
+        717.26,
+        484.63,
+        750.21,
+        542.69
+      ],
+      "conf": 0.40826,
+      "z_img": -0.5192438703817119
+    },
+    {
+      "img_id": "SWJTU/train_244",
+      "box_xyxy": [
+        323.1,
+        469.81,
+        353.96,
+        504.99
+      ],
+      "conf": 0.39816,
+      "z_img": -0.5077051177065628
+    },
+    {
+      "img_id": "SWJTU/train_26",
+      "box_xyxy": [
+        688.36,
+        487.56,
+        745.26,
+        589.76
+      ],
+      "conf": 0.87363,
+      "z_img": -0.14352051894919352
+    },
+    {
+      "img_id": "SWJTU/train_26",
+      "box_xyxy": [
+        939.0,
+        346.96,
+        1008.51,
+        455.72
+      ],
+      "conf": 0.75575,
+      "z_img": -0.09416346243251965
+    },
+    {
+      "img_id": "SWJTU/train_26",
+      "box_xyxy": [
+        647.16,
+        356.82,
+        696.99,
+        414.01
+      ],
+      "conf": 0.7033,
+      "z_img": -0.2772396366042958
+    },
+    {
+      "img_id": "SWJTU/train_26",
+      "box_xyxy": [
+        297.32,
+        389.09,
+        360.76,
+        452.56
+      ],
+      "conf": 0.60472,
+      "z_img": -0.11551651525178991
+    },
+    {
+      "img_id": "SWJTU/train_26",
+      "box_xyxy": [
+        711.6,
+        410.09,
+        744.95,
+        494.92
+      ],
+      "conf": 0.5284,
+      "z_img": -0.41288402951359454
+    },
+    {
+      "img_id": "SWJTU/train_26",
+      "box_xyxy": [
+        147.55,
+        354.17,
+        197.99,
+        410.83
+      ],
+      "conf": 0.52115,
+      "z_img": -0.13441921774753735
+    },
+    {
+      "img_id": "SWJTU/train_26",
+      "box_xyxy": [
+        495.33,
+        469.14,
+        515.42,
+        501.74
+      ],
+      "conf": 0.38533,
+      "z_img": -0.6355814932916191
+    },
+    {
+      "img_id": "SWJTU/train_26",
+      "box_xyxy": [
+        432.06,
+        402.97,
+        471.46,
+        440.0
+      ],
+      "conf": 0.35676,
+      "z_img": -0.42111020559970685
+    },
+    {
+      "img_id": "SWJTU/train_26",
+      "box_xyxy": [
+        397.51,
+        425.41,
+        426.94,
+        463.14
+      ],
+      "conf": 0.35211,
+      "z_img": -0.6132876809731391
+    },
+    {
+      "img_id": "SWJTU/train_302",
+      "box_xyxy": [
+        326.49,
+        473.99,
+        379.5,
+        552.66
+      ],
+      "conf": 0.70525,
+      "z_img": -0.30803365073495426
+    },
+    {
+      "img_id": "SWJTU/train_392",
+      "box_xyxy": [
+        326.79,
+        485.14,
+        403.11,
+        590.88
+      ],
+      "conf": 0.85595,
+      "z_img": -0.229660678922066
+    },
+    {
+      "img_id": "SWJTU/train_392",
+      "box_xyxy": [
+        150.02,
+        489.13,
+        210.14,
+        554.92
+      ],
+      "conf": 0.73666,
+      "z_img": -0.24202151109493852
+    },
+    {
+      "img_id": "SWJTU/train_392",
+      "box_xyxy": [
+        545.21,
+        422.21,
+        587.2,
+        491.99
+      ],
+      "conf": 0.61749,
+      "z_img": -0.3984129094560646
+    },
+    {
+      "img_id": "SWJTU/train_392",
+      "box_xyxy": [
+        790.54,
+        395.92,
+        848.36,
+        496.5
+      ],
+      "conf": 0.38048,
+      "z_img": 0.033141361622919044
+    },
+    {
+      "img_id": "SWJTU/train_50",
+      "box_xyxy": [
+        117.45,
+        441.6,
+        187.41,
+        552.93
+      ],
+      "conf": 0.90395,
+      "z_img": -0.4840870850966196
+    },
+    {
+      "img_id": "SWJTU/train_50",
+      "box_xyxy": [
+        383.24,
+        420.46,
+        445.67,
+        504.34
+      ],
+      "conf": 0.81491,
+      "z_img": -0.34866670065772704
+    },
+    {
+      "img_id": "SWJTU/train_50",
+      "box_xyxy": [
+        942.64,
+        429.77,
+        1000.39,
+        534.55
+      ],
+      "conf": 0.79147,
+      "z_img": 0.023494620914699435
+    },
+    {
+      "img_id": "SWJTU/train_50",
+      "box_xyxy": [
+        0.33,
+        426.23,
+        35.42,
+        501.55
+      ],
+      "conf": 0.61617,
+      "z_img": -0.3318615204201295
+    },
+    {
+      "img_id": "SWJTU/train_50",
+      "box_xyxy": [
+        325.64,
+        351.72,
+        376.89,
+        418.26
+      ],
+      "conf": 0.58182,
+      "z_img": -0.4112374445520828
+    },
+    {
+      "img_id": "SWJTU/train_50",
+      "box_xyxy": [
+        89.05,
+        433.65,
+        116.2,
+        470.04
+      ],
+      "conf": 0.44713,
+      "z_img": -0.6544128894100851
+    },
+    {
+      "img_id": "SWJTU/train_50",
+      "box_xyxy": [
+        341.0,
+        428.21,
+        383.83,
+        476.51
+      ],
+      "conf": 0.40013,
+      "z_img": -0.5442104726456942
+    },
+    {
+      "img_id": "SWJTU/train_608",
+      "box_xyxy": [
+        971.84,
+        371.37,
+        1023.42,
+        536.22
+      ],
+      "conf": 0.89639,
+      "z_img": -0.15935294551305085
+    },
+    {
+      "img_id": "SWJTU/train_608",
+      "box_xyxy": [
+        498.08,
+        517.09,
+        563.04,
+        590.86
+      ],
+      "conf": 0.78619,
+      "z_img": -0.25456201584666066
+    },
+    {
+      "img_id": "SWJTU/train_608",
+      "box_xyxy": [
+        599.5,
+        484.64,
+        660.75,
+        590.72
+      ],
+      "conf": 0.75796,
+      "z_img": -0.27469686455769593
+    },
+    {
+      "img_id": "SWJTU/train_608",
+      "box_xyxy": [
+        23.85,
+        517.02,
+        53.73,
+        556.53
+      ],
+      "conf": 0.73914,
+      "z_img": -0.471766696316954
+    },
+    {
+      "img_id": "SWJTU/train_608",
+      "box_xyxy": [
+        359.13,
+        373.96,
+        410.26,
+        476.49
+      ],
+      "conf": 0.7274,
+      "z_img": -0.20192376850209692
+    },
+    {
+      "img_id": "SWJTU/train_608",
+      "box_xyxy": [
+        313.35,
+        469.69,
+        344.83,
+        507.05
+      ],
+      "conf": 0.68159,
+      "z_img": -0.4979779547282839
+    },
+    {
+      "img_id": "SWJTU/train_608",
+      "box_xyxy": [
+        264.49,
+        473.08,
+        291.12,
+        512.48
+      ],
+      "conf": 0.62626,
+      "z_img": -0.4824094020642155
+    },
+    {
+      "img_id": "SWJTU/train_608",
+      "box_xyxy": [
+        343.6,
+        424.16,
+        374.22,
+        487.94
+      ],
+      "conf": 0.6256,
+      "z_img": -0.4858251353276947
+    },
+    {
+      "img_id": "SWJTU/train_608",
+      "box_xyxy": [
+        164.07,
+        525.33,
+        189.99,
+        566.35
+      ],
+      "conf": 0.61223,
+      "z_img": -0.5235060664869179
+    },
+    {
+      "img_id": "SWJTU/train_608",
+      "box_xyxy": [
+        80.71,
+        462.74,
+        116.25,
+        576.15
+      ],
+      "conf": 0.43823,
+      "z_img": -0.29914632370681027
+    },
+    {
+      "img_id": "SWJTU/train_608",
+      "box_xyxy": [
+        50.65,
+        471.22,
+        76.64,
+        509.11
+      ],
+      "conf": 0.39275,
+      "z_img": -0.41355541048987154
+    },
+    {
+      "img_id": "SWJTU/train_630",
+      "box_xyxy": [
+        392.32,
+        438.74,
+        463.26,
+        573.73
+      ],
+      "conf": 0.82,
+      "z_img": -0.47361219702892887
+    },
+    {
+      "img_id": "SWJTU/train_630",
+      "box_xyxy": [
+        685.79,
+        498.95,
+        734.23,
+        560.7
+      ],
+      "conf": 0.72665,
+      "z_img": -0.47116888193901485
+    },
+    {
+      "img_id": "SWJTU/train_630",
+      "box_xyxy": [
+        543.24,
+        477.76,
+        592.42,
+        590.52
+      ],
+      "conf": 0.60023,
+      "z_img": -0.35222830336200156
+    },
+    {
+      "img_id": "SWJTU/train_630",
+      "box_xyxy": [
+        189.6,
+        373.03,
+        250.81,
+        429.01
+      ],
+      "conf": 0.52701,
+      "z_img": -0.2400312744331509
+    },
+    {
+      "img_id": "SWJTU/train_630",
+      "box_xyxy": [
+        625.82,
+        490.06,
+        669.45,
+        547.06
+      ],
+      "conf": 0.51085,
+      "z_img": -0.5566849100860047
+    },
+    {
+      "img_id": "SWJTU/train_630",
+      "box_xyxy": [
+        948.14,
+        417.62,
+        1012.26,
+        500.33
+      ],
+      "conf": 0.47968,
+      "z_img": -0.33307271305707586
+    },
+    {
+      "img_id": "SWJTU/train_652",
+      "box_xyxy": [
+        572.48,
+        450.69,
+        633.63,
+        586.38
+      ],
+      "conf": 0.87487,
+      "z_img": -0.2191503708698584
+    },
+    {
+      "img_id": "SWJTU/train_652",
+      "box_xyxy": [
+        788.53,
+        442.51,
+        813.78,
+        504.42
+      ],
+      "conf": 0.5425,
+      "z_img": -0.30900202292650036
+    },
+    {
+      "img_id": "SWJTU/train_652",
+      "box_xyxy": [
+        425.3,
+        416.85,
+        486.89,
+        493.86
+      ],
+      "conf": 0.52596,
+      "z_img": -0.13216453135536074
+    },
+    {
+      "img_id": "SWJTU/train_652",
+      "box_xyxy": [
+        640.23,
+        426.97,
+        703.94,
+        532.81
+      ],
+      "conf": 0.48856,
+      "z_img": -0.1631827376938638
+    },
+    {
+      "img_id": "SWJTU/train_652",
+      "box_xyxy": [
+        834.62,
+        440.24,
+        861.53,
+        517.6
+      ],
+      "conf": 0.39096,
+      "z_img": -0.4679703304113284
+    },
+    {
+      "img_id": "SWJTU/train_792",
+      "box_xyxy": [
+        297.75,
+        489.48,
+        363.35,
+        546.99
+      ],
+      "conf": 0.61104,
+      "z_img": -0.3781408235406516
+    },
+    {
+      "img_id": "SWJTU/train_792",
+      "box_xyxy": [
+        28.8,
+        487.92,
+        90.91,
+        582.63
+      ],
+      "conf": 0.60246,
+      "z_img": -0.1425432311072896
+    },
+    {
+      "img_id": "SWJTU/train_792",
+      "box_xyxy": [
+        343.08,
+        553.52,
+        375.61,
+        590.65
+      ],
+      "conf": 0.49858,
+      "z_img": -0.5248399732492596
+    },
+    {
+      "img_id": "SWJTU/train_792",
+      "box_xyxy": [
+        0.51,
+        436.29,
+        56.49,
+        586.62
+      ],
+      "conf": 0.37942,
+      "z_img": 0.13375370211139773
+    },
+    {
+      "img_id": "SWJTU/train_856",
+      "box_xyxy": [
+        273.91,
+        539.25,
+        351.02,
+        590.98
+      ],
+      "conf": 0.85091,
+      "z_img": -0.08424097590056615
+    },
+    {
+      "img_id": "SWJTU/train_856",
+      "box_xyxy": [
+        847.94,
+        508.94,
+        911.11,
+        590.53
+      ],
+      "conf": 0.83209,
+      "z_img": -0.3131994259649454
+    },
+    {
+      "img_id": "SWJTU/train_856",
+      "box_xyxy": [
+        4.01,
+        467.64,
+        96.16,
+        590.12
+      ],
+      "conf": 0.81115,
+      "z_img": 0.2612453610612888
+    },
+    {
+      "img_id": "SWJTU/train_856",
+      "box_xyxy": [
+        513.67,
+        456.78,
+        570.53,
+        543.23
+      ],
+      "conf": 0.79155,
+      "z_img": -0.05801810402490354
+    },
+    {
+      "img_id": "SWJTU/train_856",
+      "box_xyxy": [
+        407.04,
+        518.22,
+        483.21,
+        590.75
+      ],
+      "conf": 0.6243,
+      "z_img": -0.13537557605810824
+    },
+    {
+      "img_id": "SWJTU/train_856",
+      "box_xyxy": [
+        789.33,
+        370.06,
+        837.15,
+        457.99
+      ],
+      "conf": 0.56978,
+      "z_img": -0.0947301246508312
+    },
+    {
+      "img_id": "SWJTU/train_856",
+      "box_xyxy": [
+        484.74,
+        483.17,
+        519.05,
+        536.55
+      ],
+      "conf": 0.39675,
+      "z_img": -0.0832576182052288
+    },
+    {
+      "img_id": "SWJTU/train_856",
+      "box_xyxy": [
+        994.33,
+        438.91,
+        1023.79,
+        537.49
+      ],
+      "conf": 0.36877,
+      "z_img": -0.3098396205058761
+    },
+    {
+      "img_id": "SWJTU/train_908",
+      "box_xyxy": [
+        487.03,
+        435.04,
+        552.04,
+        555.61
+      ],
+      "conf": 0.89522,
+      "z_img": -0.256486108334999
+    },
+    {
+      "img_id": "SWJTU/train_908",
+      "box_xyxy": [
+        410.03,
+        426.4,
+        463.91,
+        554.91
+      ],
+      "conf": 0.81139,
+      "z_img": -0.0031980811513092145
+    },
+    {
+      "img_id": "SWJTU/train_908",
+      "box_xyxy": [
+        986.62,
+        399.09,
+        1023.75,
+        503.45
+      ],
+      "conf": 0.61018,
+      "z_img": -0.23186088346991804
+    },
+    {
+      "img_id": "SWJTU/train_908",
+      "box_xyxy": [
+        470.11,
+        444.8,
+        497.41,
+        496.06
+      ],
+      "conf": 0.36362,
+      "z_img": -0.3066959824105537
+    },
+    {
+      "img_id": "SWJTU/train_963_RGB",
+      "box_xyxy": [
+        611.27,
+        266.12,
+        666.5,
+        328.39
+      ],
+      "conf": 0.74831,
+      "z_img": -0.24415714533438662
+    },
+    {
+      "img_id": "SWJTU/train_963_RGB",
+      "box_xyxy": [
+        118.99,
+        365.67,
+        184.67,
+        476.1
+      ],
+      "conf": 0.74106,
+      "z_img": -0.028669967823356006
+    },
+    {
+      "img_id": "SWJTU/train_963_RGB",
+      "box_xyxy": [
+        508.05,
+        234.87,
+        564.62,
+        325.24
+      ],
+      "conf": 0.50908,
+      "z_img": -0.25456156914124967
+    },
+    {
+      "img_id": "SWJTU/train_963_RGB",
+      "box_xyxy": [
+        575.67,
+        274.14,
+        604.72,
+        313.53
+      ],
+      "conf": 0.48235,
+      "z_img": -0.2804570239494422
+    },
+    {
+      "img_id": "SWJTU/train_963_RGB",
+      "box_xyxy": [
+        671.49,
+        263.97,
+        701.17,
+        307.18
+      ],
+      "conf": 0.44109,
+      "z_img": -0.2543303597233194
+    },
+    {
+      "img_id": "SWJTU/train_963_RGB",
+      "box_xyxy": [
+        108.77,
+        326.41,
+        133.76,
+        363.78
+      ],
+      "conf": 0.39005,
+      "z_img": -0.30419452419028536
+    },
+    {
+      "img_id": "SWJTU/train_963_RGB",
+      "box_xyxy": [
+        50.79,
+        326.73,
+        86.87,
+        365.48
+      ],
+      "conf": 0.3569,
+      "z_img": -0.31205564439991523
+    },
+    {
+      "img_id": "SWJTU/val_102",
+      "box_xyxy": [
+        541.94,
+        407.21,
+        613.28,
+        528.18
+      ],
+      "conf": 0.90911,
+      "z_img": -0.410906174819567
+    },
+    {
+      "img_id": "SWJTU/val_102",
+      "box_xyxy": [
+        5.04,
+        374.56,
+        60.71,
+        487.09
+      ],
+      "conf": 0.8852,
+      "z_img": -0.43063352044907777
+    },
+    {
+      "img_id": "SWJTU/val_102",
+      "box_xyxy": [
+        770.05,
+        485.85,
+        830.24,
+        590.72
+      ],
+      "conf": 0.84765,
+      "z_img": -0.4500400962309543
+    },
+    {
+      "img_id": "SWJTU/val_102",
+      "box_xyxy": [
+        461.22,
+        502.35,
+        520.8,
+        590.53
+      ],
+      "conf": 0.63887,
+      "z_img": 0.04105854049719326
+    },
+    {
+      "img_id": "SWJTU/val_102",
+      "box_xyxy": [
+        671.22,
+        334.6,
+        722.68,
+        454.41
+      ],
+      "conf": 0.61277,
+      "z_img": -0.2744186046511628
+    },
+    {
+      "img_id": "SWJTU/val_102",
+      "box_xyxy": [
+        339.02,
+        464.76,
+        401.72,
+        590.59
+      ],
+      "conf": 0.60703,
+      "z_img": 0.14113873295910184
+    },
+    {
+      "img_id": "SWJTU/val_1066_RGB",
+      "box_xyxy": [
+        232.23,
+        188.12,
+        290.78,
+        296.3
+      ],
+      "conf": 0.90717,
+      "z_img": 0.3629069153616048
+    },
+    {
+      "img_id": "SWJTU/val_1066_RGB",
+      "box_xyxy": [
+        86.66,
+        210.6,
+        153.36,
+        317.18
+      ],
+      "conf": 0.90433,
+      "z_img": 0.2387471405947563
+    },
+    {
+      "img_id": "SWJTU/val_1066_RGB",
+      "box_xyxy": [
+        524.16,
+        313.34,
+        592.28,
+        415.73
+      ],
+      "conf": 0.90236,
+      "z_img": 0.34939292627133556
+    },
+    {
+      "img_id": "SWJTU/val_1066_RGB",
+      "box_xyxy": [
+        664.55,
+        238.11,
+        730.89,
+        347.47
+      ],
+      "conf": 0.90233,
+      "z_img": 0.10346647897237375
+    },
+    {
+      "img_id": "SWJTU/val_1066_RGB",
+      "box_xyxy": [
+        0.24,
+        173.19,
+        50.28,
+        292.57
+      ],
+      "conf": 0.88588,
+      "z_img": 0.4186521203589653
+    },
+    {
+      "img_id": "SWJTU/val_1066_RGB",
+      "box_xyxy": [
+        496.32,
+        244.91,
+        553.61,
+        358.88
+      ],
+      "conf": 0.87548,
+      "z_img": 0.20721449938412811
+    },
+    {
+      "img_id": "SWJTU/val_1066_RGB",
+      "box_xyxy": [
+        943.73,
+        231.27,
+        1001.68,
+        311.62
+      ],
+      "conf": 0.82951,
+      "z_img": 0.3848671476332923
+    },
+    {
+      "img_id": "SWJTU/val_1066_RGB",
+      "box_xyxy": [
+        332.23,
+        156.39,
+        367.71,
+        235.78
+      ],
+      "conf": 0.72198,
+      "z_img": 0.3769839873306352
+    },
+    {
+      "img_id": "SWJTU/val_1066_RGB",
+      "box_xyxy": [
+        812.15,
+        92.65,
+        857.89,
+        170.65
+      ],
+      "conf": 0.70309,
+      "z_img": 0.2933661798345944
+    },
+    {
+      "img_id": "SWJTU/val_1066_RGB",
+      "box_xyxy": [
+        839.43,
+        164.95,
+        890.26,
+        225.55
+      ],
+      "conf": 0.69583,
+      "z_img": 0.2356501847615696
+    },
+    {
+      "img_id": "SWJTU/val_1066_RGB",
+      "box_xyxy": [
+        749.47,
+        102.71,
+        788.79,
+        205.68
+      ],
+      "conf": 0.56995,
+      "z_img": 0.5346471933837762
+    },
+    {
+      "img_id": "SWJTU/val_1066_RGB",
+      "box_xyxy": [
+        505.49,
+        0.66,
+        597.66,
+        51.0
+      ],
+      "conf": 0.56638,
+      "z_img": 0.8972725673060004
+    },
+    {
+      "img_id": "SWJTU/val_1066_RGB",
+      "box_xyxy": [
+        595.96,
+        185.81,
+        621.9,
+        236.31
+      ],
+      "conf": 0.48022,
+      "z_img": -0.05560443427767024
+    },
+    {
+      "img_id": "SWJTU/val_1066_RGB",
+      "box_xyxy": [
+        533.19,
+        187.28,
+        560.81,
+        227.47
+      ],
+      "conf": 0.47886,
+      "z_img": -0.038571177195143413
+    },
+    {
+      "img_id": "SWJTU/val_1066_RGB",
+      "box_xyxy": [
+        492.49,
+        191.11,
+        517.36,
+        237.26
+      ],
+      "conf": 0.47321,
+      "z_img": -0.05335210276262537
+    },
+    {
+      "img_id": "SWJTU/val_1066_RGB",
+      "box_xyxy": [
+        774.69,
+        199.02,
+        801.16,
+        241.06
+      ],
+      "conf": 0.46043,
+      "z_img": -0.05159246876649657
+    },
+    {
+      "img_id": "SWJTU/val_1066_RGB",
+      "box_xyxy": [
+        653.57,
+        221.98,
+        675.88,
+        255.47
+      ],
+      "conf": 0.35188,
+      "z_img": -0.12366707724793242
+    },
+    {
+      "img_id": "SWJTU/val_128",
+      "box_xyxy": [
+        29.36,
+        390.45,
+        99.91,
+        533.91
+      ],
+      "conf": 0.89894,
+      "z_img": -0.254685208974876
+    },
+    {
+      "img_id": "SWJTU/val_128",
+      "box_xyxy": [
+        876.21,
+        454.07,
+        944.57,
+        549.77
+      ],
+      "conf": 0.73491,
+      "z_img": -0.08922528797643307
+    },
+    {
+      "img_id": "SWJTU/val_128",
+      "box_xyxy": [
+        453.39,
+        459.54,
+        507.44,
+        586.78
+      ],
+      "conf": 0.67226,
+      "z_img": -0.12888097152151443
+    },
+    {
+      "img_id": "SWJTU/val_128",
+      "box_xyxy": [
+        393.55,
+        409.84,
+        475.23,
+        526.24
+      ],
+      "conf": 0.62174,
+      "z_img": -0.13469258031691428
+    },
+    {
+      "img_id": "SWJTU/val_128",
+      "box_xyxy": [
+        701.4,
+        378.74,
+        752.09,
+        485.93
+      ],
+      "conf": 0.60966,
+      "z_img": -0.16511806165753706
+    },
+    {
+      "img_id": "SWJTU/val_128",
+      "box_xyxy": [
+        730.81,
+        447.55,
+        792.58,
+        566.9
+      ],
+      "conf": 0.53995,
+      "z_img": -0.1948598243163481
+    },
+    {
+      "img_id": "SWJTU/val_128",
+      "box_xyxy": [
+        94.2,
+        387.84,
+        182.45,
+        480.83
+      ],
+      "conf": 0.5292,
+      "z_img": -0.25895845073619944
+    },
+    {
+      "img_id": "SWJTU/val_128",
+      "box_xyxy": [
+        628.42,
+        530.19,
+        648.77,
+        572.32
+      ],
+      "conf": 0.47071,
+      "z_img": -0.5056740638262073
+    },
+    {
+      "img_id": "SWJTU/val_128",
+      "box_xyxy": [
+        817.08,
+        507.08,
+        843.43,
+        554.57
+      ],
+      "conf": 0.46954,
+      "z_img": -0.3181001167129156
+    },
+    {
+      "img_id": "SWJTU/val_128",
+      "box_xyxy": [
+        958.99,
+        506.81,
+        989.97,
+        562.15
+      ],
+      "conf": 0.42992,
+      "z_img": -0.42065791898467775
+    },
+    {
+      "img_id": "SWJTU/val_128",
+      "box_xyxy": [
+        791.95,
+        496.73,
+        819.48,
+        542.82
+      ],
+      "conf": 0.40839,
+      "z_img": -0.26810318810543154
+    },
+    {
+      "img_id": "SWJTU/val_128",
+      "box_xyxy": [
+        858.38,
+        492.92,
+        887.84,
+        547.2
+      ],
+      "conf": 0.4042,
+      "z_img": -0.3726266815874025
+    },
+    {
+      "img_id": "SWJTU/val_128",
+      "box_xyxy": [
+        341.24,
+        474.27,
+        377.95,
+        518.4
+      ],
+      "conf": 0.37923,
+      "z_img": -0.3661313541101909
+    },
+    {
+      "img_id": "SWJTU/val_128",
+      "box_xyxy": [
+        594.93,
+        507.33,
+        616.55,
+        544.23
+      ],
+      "conf": 0.3501,
+      "z_img": -0.19759469904359508
+    },
+    {
+      "img_id": "SWJTU/val_400",
+      "box_xyxy": [
+        653.12,
+        463.36,
+        695.94,
+        541.94
+      ],
+      "conf": 0.72755,
+      "z_img": 0.08319692723848812
+    },
+    {
+      "img_id": "SWJTU/val_400",
+      "box_xyxy": [
+        394.1,
+        417.62,
+        441.12,
+        549.45
+      ],
+      "conf": 0.67945,
+      "z_img": -0.4306090960585811
+    },
+    {
+      "img_id": "SWJTU/val_400",
+      "box_xyxy": [
+        882.75,
+        366.11,
+        940.72,
+        507.81
+      ],
+      "conf": 0.61083,
+      "z_img": -0.28013965343584674
+    },
+    {
+      "img_id": "SWJTU/val_400",
+      "box_xyxy": [
+        985.84,
+        481.86,
+        1019.56,
+        532.24
+      ],
+      "conf": 0.42958,
+      "z_img": -0.5300960466479646
+    },
+    {
+      "img_id": "SWJTU/val_400",
+      "box_xyxy": [
+        486.17,
+        413.18,
+        528.05,
+        478.21
+      ],
+      "conf": 0.41399,
+      "z_img": -0.32076315306401476
+    },
+    {
+      "img_id": "SWJTU/val_400",
+      "box_xyxy": [
+        928.29,
+        436.46,
+        966.82,
+        505.06
+      ],
+      "conf": 0.40272,
+      "z_img": -0.40753494826978165
+    },
+    {
+      "img_id": "SWJTU/val_400",
+      "box_xyxy": [
+        108.04,
+        488.18,
+        174.31,
+        581.07
+      ],
+      "conf": 0.38999,
+      "z_img": -0.0337987516906358
+    },
+    {
+      "img_id": "SWJTU/val_400",
+      "box_xyxy": [
+        437.38,
+        433.08,
+        474.63,
+        500.56
+      ],
+      "conf": 0.38495,
+      "z_img": -0.48163221159156017
+    },
+    {
+      "img_id": "SWJTU/val_542",
+      "box_xyxy": [
+        820.18,
+        429.82,
+        896.61,
+        536.01
+      ],
+      "conf": 0.82418,
+      "z_img": -0.049833271582067434
+    },
+    {
+      "img_id": "SWJTU/val_542",
+      "box_xyxy": [
+        218.83,
+        439.92,
+        246.9,
+        515.76
+      ],
+      "conf": 0.69148,
+      "z_img": -0.46795109299740645
+    },
+    {
+      "img_id": "SWJTU/val_542",
+      "box_xyxy": [
+        393.38,
+        462.12,
+        425.34,
+        516.81
+      ],
+      "conf": 0.68873,
+      "z_img": -0.4362726935902186
+    },
+    {
+      "img_id": "SWJTU/val_542",
+      "box_xyxy": [
+        0.03,
+        348.91,
+        58.97,
+        553.3
+      ],
+      "conf": 0.66902,
+      "z_img": 0.5042608373471656
+    },
+    {
+      "img_id": "SWJTU/val_542",
+      "box_xyxy": [
+        318.51,
+        452.34,
+        346.88,
+        506.51
+      ],
+      "conf": 0.64547,
+      "z_img": -0.4705446461652464
+    },
+    {
+      "img_id": "SWJTU/val_542",
+      "box_xyxy": [
+        58.29,
+        454.11,
+        86.09,
+        511.58
+      ],
+      "conf": 0.63699,
+      "z_img": -0.31956280103742124
+    },
+    {
+      "img_id": "SWJTU/val_542",
+      "box_xyxy": [
+        346.91,
+        543.76,
+        404.85,
+        590.85
+      ],
+      "conf": 0.62322,
+      "z_img": -0.16728417932567619
+    },
+    {
+      "img_id": "SWJTU/val_542",
+      "box_xyxy": [
+        88.86,
+        481.36,
+        132.9,
+        537.24
+      ],
+      "conf": 0.6086,
+      "z_img": -0.28899592441645056
+    },
+    {
+      "img_id": "SWJTU/val_542",
+      "box_xyxy": [
+        114.53,
+        491.01,
+        178.89,
+        559.03
+      ],
+      "conf": 0.59822,
+      "z_img": -0.1793256761763616
+    },
+    {
+      "img_id": "SWJTU/val_542",
+      "box_xyxy": [
+        277.36,
+        440.73,
+        303.16,
+        494.63
+      ],
+      "conf": 0.56886,
+      "z_img": -0.44933308632826974
+    },
+    {
+      "img_id": "SWJTU/val_542",
+      "box_xyxy": [
+        149.04,
+        451.26,
+        173.11,
+        497.86
+      ],
+      "conf": 0.55364,
+      "z_img": -0.36124490552056315
+    },
+    {
+      "img_id": "SWJTU/val_542",
+      "box_xyxy": [
+        185.32,
+        462.86,
+        222.46,
+        531.27
+      ],
+      "conf": 0.55096,
+      "z_img": -0.37513894034827716
+    },
+    {
+      "img_id": "SWJTU/val_542",
+      "box_xyxy": [
+        252.66,
+        443.55,
+        276.85,
+        509.05
+      ],
+      "conf": 0.53131,
+      "z_img": -0.4778621711745091
+    },
+    {
+      "img_id": "SWJTU/val_542",
+      "box_xyxy": [
+        448.43,
+        491.1,
+        474.44,
+        534.86
+      ],
+      "conf": 0.4055,
+      "z_img": -0.5257502778806965
+    },
+    {
+      "img_id": "SWJTU/val_542",
+      "box_xyxy": [
+        128.13,
+        400.86,
+        166.88,
+        455.57
+      ],
+      "conf": 0.37511,
+      "z_img": -0.17691737680622452
+    },
+    {
+      "img_id": "SWJTU/val_542",
+      "box_xyxy": [
+        418.58,
+        441.57,
+        460.34,
+        508.08
+      ],
+      "conf": 0.35745,
+      "z_img": -0.5017599110781771
+    },
+    {
+      "img_id": "SWJTU/val_550",
+      "box_xyxy": [
+        485.87,
+        524.38,
+        551.99,
+        590.94
+      ],
+      "conf": 0.82674,
+      "z_img": -0.29224293445580274
+    },
+    {
+      "img_id": "SWJTU/val_550",
+      "box_xyxy": [
+        949.9,
+        484.04,
+        1001.91,
+        575.37
+      ],
+      "conf": 0.6146,
+      "z_img": -0.1282822208859491
+    },
+    {
+      "img_id": "SWJTU/val_550",
+      "box_xyxy": [
+        284.47,
+        441.45,
+        364.61,
+        495.21
+      ],
+      "conf": 0.55225,
+      "z_img": -0.3219081980356785
+    },
+    {
+      "img_id": "SWJTU/val_550",
+      "box_xyxy": [
+        984.46,
+        528.34,
+        1023.53,
+        590.76
+      ],
+      "conf": 0.45243,
+      "z_img": 0.006814992984566046
+    },
+    {
+      "img_id": "SWJTU/val_550",
+      "box_xyxy": [
+        991.21,
+        461.14,
+        1023.64,
+        528.76
+      ],
+      "conf": 0.38969,
+      "z_img": -0.17558628983764282
+    },
+    {
+      "img_id": "SWJTU/val_550",
+      "box_xyxy": [
+        747.97,
+        491.52,
+        769.91,
+        537.27
+      ],
+      "conf": 0.35313,
+      "z_img": -0.5588294247344158
+    },
+    {
+      "img_id": "SWJTU/val_706",
+      "box_xyxy": [
+        288.19,
+        412.48,
+        342.84,
+        537.64
+      ],
+      "conf": 0.80239,
+      "z_img": -0.3135925793792365
+    },
+    {
+      "img_id": "SWJTU/val_706",
+      "box_xyxy": [
+        345.23,
+        477.01,
+        412.65,
+        556.2
+      ],
+      "conf": 0.46816,
+      "z_img": -0.2989653942204781
+    },
+    {
+      "img_id": "SWJTU/val_706",
+      "box_xyxy": [
+        755.24,
+        431.96,
+        810.05,
+        489.64
+      ],
+      "conf": 0.37117,
+      "z_img": -0.3321441312879058
+    },
+    {
+      "img_id": "SWJTU/val_706",
+      "box_xyxy": [
+        256.06,
+        470.24,
+        277.5,
+        518.65
+      ],
+      "conf": 0.36243,
+      "z_img": -0.4740456653585444
+    },
+    {
+      "img_id": "SWJTU/val_74",
+      "box_xyxy": [
+        197.99,
+        458.02,
+        255.32,
+        565.26
+      ],
+      "conf": 0.90858,
+      "z_img": -0.13163593110827757
+    },
+    {
+      "img_id": "SWJTU/val_74",
+      "box_xyxy": [
+        19.39,
+        475.48,
+        80.62,
+        566.69
+      ],
+      "conf": 0.89277,
+      "z_img": -0.27562479416806507
+    },
+    {
+      "img_id": "SWJTU/val_74",
+      "box_xyxy": [
+        494.05,
+        492.06,
+        557.58,
+        590.99
+      ],
+      "conf": 0.82818,
+      "z_img": -0.14205871744236406
+    },
+    {
+      "img_id": "SWJTU/val_74",
+      "box_xyxy": [
+        932.99,
+        528.33,
+        995.56,
+        590.96
+      ],
+      "conf": 0.79665,
+      "z_img": 0.06330877625148833
+    },
+    {
+      "img_id": "SWJTU/val_74",
+      "box_xyxy": [
+        97.67,
+        437.87,
+        141.63,
+        491.67
+      ],
+      "conf": 0.73496,
+      "z_img": -0.2715714883714759
+    },
+    {
+      "img_id": "SWJTU/val_74",
+      "box_xyxy": [
+        143.53,
+        445.76,
+        190.85,
+        520.74
+      ],
+      "conf": 0.62868,
+      "z_img": -0.23316159058474972
+    },
+    {
+      "img_id": "SWJTU/val_74",
+      "box_xyxy": [
+        869.12,
+        516.58,
+        929.92,
+        590.78
+      ],
+      "conf": 0.49732,
+      "z_img": 0.08415434891966132
+    },
+    {
+      "img_id": "SWJTU/val_74",
+      "box_xyxy": [
+        0.06,
+        309.34,
+        39.28,
+        441.5
+      ],
+      "conf": 0.48635,
+      "z_img": 0.10229771772344151
+    },
+    {
+      "img_id": "SWJTU/val_74",
+      "box_xyxy": [
+        527.86,
+        465.31,
+        576.27,
+        543.86
+      ],
+      "conf": 0.38474,
+      "z_img": -0.12352931951509918
+    },
+    {
+      "img_id": "SWJTU/val_904",
+      "box_xyxy": [
+        806.03,
+        404.13,
+        874.07,
+        540.49
+      ],
+      "conf": 0.89883,
+      "z_img": -0.3546204231853734
+    },
+    {
+      "img_id": "SWJTU/val_904",
+      "box_xyxy": [
+        725.32,
+        425.43,
+        788.26,
+        541.83
+      ],
+      "conf": 0.886,
+      "z_img": -0.18089476217965686
+    },
+    {
+      "img_id": "SWJTU/val_904",
+      "box_xyxy": [
+        0.15,
+        441.11,
+        51.59,
+        581.11
+      ],
+      "conf": 0.84697,
+      "z_img": -0.008669610721974337
+    },
+    {
+      "img_id": "SWJTU/val_904",
+      "box_xyxy": [
+        256.48,
+        420.29,
+        337.92,
+        505.07
+      ],
+      "conf": 0.79799,
+      "z_img": -0.17505944727063566
+    },
+    {
+      "img_id": "SWJTU/val_904",
+      "box_xyxy": [
+        332.04,
+        463.11,
+        366.33,
+        509.82
+      ],
+      "conf": 0.52216,
+      "z_img": -0.3381148181569992
+    }
+  ],
+  "aguiar_phenology_frame_accounting": {
+    "adaptation_pool": {
+      "total": 595,
+      "May_11_05_2021_post_bloom_tiny_grape_bunch": 564,
+      "June_23_06_2021_medium_grape_bunch": 31
+    },
+    "blind_test": {
+      "total": 710,
+      "May_11_05_2021_post_bloom_tiny_grape_bunch": 100,
+      "June_23_06_2021_medium_grape_bunch": 610
+    }
+  }
+}

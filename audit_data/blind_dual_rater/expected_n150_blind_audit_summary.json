@@ -1,0 +1,952 @@
+{
+  "protocol": {
+    "reproducibility_script": "scripts/reproduce_n150_blind_audit.py",
+    "n_total": 150,
+    "n_batch1": 100,
+    "n_batch2": 50,
+    "test_set_images_touched": 0,
+    "blinding": "method-blinded, dataset-name-blinded, GT-vs-miss-role-blinded, depth/conf-blinded",
+    "rater_a": "Domain researcher",
+    "rater_b": "Independent non-expert rater following written rubric audit_data/blind_dual_rater/blind_audit_rubric_en.md without discussion",
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 20261208,
+    "bootstrap_methods": [
+      "Box-level multinomial resample (10,000 draws)",
+      "Dataset-stratified whole-image cluster resample across 45 unique support images (10,000 draws)"
+    ],
+    "ci_proportion_method": "Clopper-Pearson exact two-sided 95% CI (formatted directly from unrounded Beta quantiles)",
+    "aguiar_terminology_source": "Aguiar et al., Agronomy 2021, 11(9), 1890 (11_05_2021 post-bloom tiny_grape_bunch vs 23_06_2021 medium_grape_bunch)"
+  },
+  "image_cluster_accounting": {
+    "total_boxes": 150,
+    "total_unique_images": 45,
+    "batch1_unique_images": 37,
+    "batch2_unique_images": 31,
+    "shared_images_across_batches": 23,
+    "max_cross_batch_box_iou_on_shared_images": 0.1345,
+    "combined_unique_images_by_ds": {
+      "Aguiar": 19,
+      "SWJTU": 26
+    }
+  },
+  "batch1_z_lookup_fallback_accounting": {
+    "planned_quotas": {
+      "SWJTU_miss_low_z": 35,
+      "SWJTU_miss_high_z": 15,
+      "SWJTU_gt": 20,
+      "Aguiar_gt": 15,
+      "Aguiar_miss": 15
+    },
+    "swjtu_k10_clean_tsrc035_misses_pool_total": 211,
+    "swjtu_k10_clean_tsrc035_misses_true_low_z": 151,
+    "swjtu_k10_clean_tsrc035_misses_true_high_z": 60,
+    "root_cause": "In historical Batch-1 generation (historical_batch1_sampling_builder), depth_v2_small_k10_features.json was an img_id-keyed dict whereas _extract_k10_strata() iterated depth_feat.get('boxes', []), leaving z_lookup empty (zv=None). All 211 clean SWJTU T_src@0.35 misses (151 true low_z + 60 true high_z) fell into SWJTU_miss_high_z where quota=15 capped the sampled draw at 15 boxes (leaving 35 SWJTU_miss_low_z slots empty), and Aguiar T_src@0.35 had only 3 clean misses (leaving 12 Aguiar_miss slots empty); fallback top-up filled those 35 + 12 = 47 unfilled quota slots from SWJTU_gt (20 + 47 = 67).",
+    "batch1_actual_counts": {
+      "SWJTU_miss_total": 15,
+      "Aguiar_miss": 3,
+      "Aguiar_gt": 15,
+      "SWJTU_gt": 67
+    },
+    "batch1_swjtu_miss_true_low_z": 12,
+    "batch1_swjtu_miss_true_high_z": 3,
+    "batch1_fallback_slots_filled_by_swjtu_gt": 47
+  },
+  "batch1_100": {
+    "n": 100,
+    "n_unique_images": 37,
+    "unique_images_by_ds": {
+      "Aguiar": 11,
+      "SWJTU": 26
+    },
+    "rater_a_marginal": {
+      "fragment": 2,
+      "fg_bunch": 73,
+      "rear_bunch": 16,
+      "background": 9
+    },
+    "rater_b_marginal": {
+      "rear_bunch": 20,
+      "fg_bunch": 66,
+      "ambiguous": 5,
+      "background": 6,
+      "fragment": 3
+    },
+    "kappa": {
+      "5_class_exact": {
+        "agreement": 0.8,
+        "kappa": 0.5835,
+        "ci95": [
+          0.4347,
+          0.7241
+        ],
+        "ci95_box_bootstrap": [
+          0.4347,
+          0.7241
+        ],
+        "ci95_image_cluster_stratified_bootstrap": [
+          0.4447,
+          0.708
+        ]
+      },
+      "3_class_scope": {
+        "agreement": 0.83,
+        "kappa": 0.6389,
+        "ci95": [
+          0.4862,
+          0.7767
+        ],
+        "ci95_box_bootstrap": [
+          0.4862,
+          0.7767
+        ],
+        "ci95_image_cluster_stratified_bootstrap": [
+          0.4957,
+          0.7728
+        ]
+      },
+      "2_class_true_bunch": {
+        "agreement": 0.93,
+        "kappa": 0.6807,
+        "ci95": [
+          0.4161,
+          0.879
+        ],
+        "ci95_box_bootstrap": [
+          0.4161,
+          0.879
+        ],
+        "ci95_image_cluster_stratified_bootstrap": [
+          0.4711,
+          0.8619
+        ]
+      }
+    },
+    "confusion_matrix_5x5": {
+      "fg_bunch": {
+        "fg_bunch": 63,
+        "rear_bunch": 8,
+        "fragment": 2,
+        "background": 0,
+        "ambiguous": 0
+      },
+      "rear_bunch": {
+        "fg_bunch": 2,
+        "rear_bunch": 11,
+        "fragment": 1,
+        "background": 0,
+        "ambiguous": 2
+      },
+      "fragment": {
+        "fg_bunch": 1,
+        "rear_bunch": 1,
+        "fragment": 0,
+        "background": 0,
+        "ambiguous": 0
+      },
+      "background": {
+        "fg_bunch": 0,
+        "rear_bunch": 0,
+        "fragment": 0,
+        "background": 6,
+        "ambiguous": 3
+      },
+      "ambiguous": {
+        "fg_bunch": 0,
+        "rear_bunch": 0,
+        "fragment": 0,
+        "background": 0,
+        "ambiguous": 0
+      }
+    },
+    "confusion_matrix_3x3": {
+      "fg_bunch": {
+        "fg_bunch": 63,
+        "rear_bunch": 8,
+        "non_indep_or_bg": 2
+      },
+      "rear_bunch": {
+        "fg_bunch": 2,
+        "rear_bunch": 11,
+        "non_indep_or_bg": 3
+      },
+      "non_indep_or_bg": {
+        "fg_bunch": 1,
+        "rear_bunch": 1,
+        "non_indep_or_bg": 9
+      }
+    },
+    "confusion_matrix_2x2": {
+      "true_indep_bunch": {
+        "true_indep_bunch": 84,
+        "non_bunch_or_ambig": 5
+      },
+      "non_bunch_or_ambig": {
+        "true_indep_bunch": 2,
+        "non_bunch_or_ambig": 9
+      }
+    }
+  },
+  "batch2_50": {
+    "n": 50,
+    "n_unique_images": 31,
+    "unique_images_by_ds": {
+      "Aguiar": 12,
+      "SWJTU": 19
+    },
+    "rater_a_marginal": {
+      "fg_bunch": 22,
+      "background": 14,
+      "rear_bunch": 14
+    },
+    "rater_b_marginal": {
+      "fg_bunch": 8,
+      "background": 6,
+      "ambiguous": 9,
+      "rear_bunch": 26,
+      "fragment": 1
+    },
+    "kappa": {
+      "5_class_exact": {
+        "agreement": 0.54,
+        "kappa": 0.387,
+        "ci95": [
+          0.239,
+          0.5403
+        ],
+        "ci95_box_bootstrap": [
+          0.239,
+          0.5403
+        ],
+        "ci95_image_cluster_stratified_bootstrap": [
+          0.234,
+          0.5768
+        ]
+      },
+      "3_class_scope": {
+        "agreement": 0.7,
+        "kappa": 0.568,
+        "ci95": [
+          0.3949,
+          0.7333
+        ],
+        "ci95_box_bootstrap": [
+          0.3949,
+          0.7333
+        ],
+        "ci95_image_cluster_stratified_bootstrap": [
+          0.393,
+          0.7497
+        ]
+      },
+      "2_class_true_bunch": {
+        "agreement": 0.96,
+        "kappa": 0.9049,
+        "ci95": [
+          0.7525,
+          1.0
+        ],
+        "ci95_box_bootstrap": [
+          0.7525,
+          1.0
+        ],
+        "ci95_image_cluster_stratified_bootstrap": [
+          0.7295,
+          1.0
+        ]
+      }
+    },
+    "confusion_matrix_5x5": {
+      "fg_bunch": {
+        "fg_bunch": 8,
+        "rear_bunch": 13,
+        "fragment": 1,
+        "background": 0,
+        "ambiguous": 0
+      },
+      "rear_bunch": {
+        "fg_bunch": 0,
+        "rear_bunch": 13,
+        "fragment": 0,
+        "background": 0,
+        "ambiguous": 1
+      },
+      "fragment": {
+        "fg_bunch": 0,
+        "rear_bunch": 0,
+        "fragment": 0,
+        "background": 0,
+        "ambiguous": 0
+      },
+      "background": {
+        "fg_bunch": 0,
+        "rear_bunch": 0,
+        "fragment": 0,
+        "background": 6,
+        "ambiguous": 8
+      },
+      "ambiguous": {
+        "fg_bunch": 0,
+        "rear_bunch": 0,
+        "fragment": 0,
+        "background": 0,
+        "ambiguous": 0
+      }
+    },
+    "confusion_matrix_3x3": {
+      "fg_bunch": {
+        "fg_bunch": 8,
+        "rear_bunch": 13,
+        "non_indep_or_bg": 1
+      },
+      "rear_bunch": {
+        "fg_bunch": 0,
+        "rear_bunch": 13,
+        "non_indep_or_bg": 1
+      },
+      "non_indep_or_bg": {
+        "fg_bunch": 0,
+        "rear_bunch": 0,
+        "non_indep_or_bg": 14
+      }
+    },
+    "confusion_matrix_2x2": {
+      "true_indep_bunch": {
+        "true_indep_bunch": 34,
+        "non_bunch_or_ambig": 2
+      },
+      "non_bunch_or_ambig": {
+        "true_indep_bunch": 0,
+        "non_bunch_or_ambig": 14
+      }
+    }
+  },
+  "combined_150": {
+    "n": 150,
+    "n_unique_images": 45,
+    "unique_images_by_ds": {
+      "Aguiar": 19,
+      "SWJTU": 26
+    },
+    "rater_a_marginal": {
+      "fragment": 2,
+      "fg_bunch": 95,
+      "rear_bunch": 30,
+      "background": 23
+    },
+    "rater_b_marginal": {
+      "rear_bunch": 46,
+      "fg_bunch": 74,
+      "ambiguous": 14,
+      "background": 12,
+      "fragment": 4
+    },
+    "kappa": {
+      "5_class_exact": {
+        "agreement": 0.7133,
+        "kappa": 0.5328,
+        "ci95": [
+          0.4265,
+          0.6355
+        ],
+        "ci95_box_bootstrap": [
+          0.4265,
+          0.6355
+        ],
+        "ci95_image_cluster_stratified_bootstrap": [
+          0.4237,
+          0.6478
+        ]
+      },
+      "3_class_scope": {
+        "agreement": 0.7867,
+        "kappa": 0.6402,
+        "ci95": [
+          0.5285,
+          0.7461
+        ],
+        "ci95_box_bootstrap": [
+          0.5285,
+          0.7461
+        ],
+        "ci95_image_cluster_stratified_bootstrap": [
+          0.5289,
+          0.7496
+        ]
+      },
+      "2_class_true_bunch": {
+        "agreement": 0.94,
+        "kappa": 0.8,
+        "ci95": [
+          0.657,
+          0.9145
+        ],
+        "ci95_box_bootstrap": [
+          0.657,
+          0.9145
+        ],
+        "ci95_image_cluster_stratified_bootstrap": [
+          0.6755,
+          0.9038
+        ]
+      }
+    },
+    "confusion_matrix_5x5": {
+      "fg_bunch": {
+        "fg_bunch": 71,
+        "rear_bunch": 21,
+        "fragment": 3,
+        "background": 0,
+        "ambiguous": 0
+      },
+      "rear_bunch": {
+        "fg_bunch": 2,
+        "rear_bunch": 24,
+        "fragment": 1,
+        "background": 0,
+        "ambiguous": 3
+      },
+      "fragment": {
+        "fg_bunch": 1,
+        "rear_bunch": 1,
+        "fragment": 0,
+        "background": 0,
+        "ambiguous": 0
+      },
+      "background": {
+        "fg_bunch": 0,
+        "rear_bunch": 0,
+        "fragment": 0,
+        "background": 12,
+        "ambiguous": 11
+      },
+      "ambiguous": {
+        "fg_bunch": 0,
+        "rear_bunch": 0,
+        "fragment": 0,
+        "background": 0,
+        "ambiguous": 0
+      }
+    },
+    "confusion_matrix_3x3": {
+      "fg_bunch": {
+        "fg_bunch": 71,
+        "rear_bunch": 21,
+        "non_indep_or_bg": 3
+      },
+      "rear_bunch": {
+        "fg_bunch": 2,
+        "rear_bunch": 24,
+        "non_indep_or_bg": 4
+      },
+      "non_indep_or_bg": {
+        "fg_bunch": 1,
+        "rear_bunch": 1,
+        "non_indep_or_bg": 23
+      }
+    },
+    "confusion_matrix_2x2": {
+      "true_indep_bunch": {
+        "true_indep_bunch": 118,
+        "non_bunch_or_ambig": 7
+      },
+      "non_bunch_or_ambig": {
+        "true_indep_bunch": 2,
+        "non_bunch_or_ambig": 23
+      }
+    }
+  },
+  "unblinded_by_ds_role": {
+    "SWJTU_gt": {
+      "n": 69,
+      "n_unique_images": 25,
+      "exact_5cls_agree": 64,
+      "both_fg_bunch": 64,
+      "both_rear_bunch": 0,
+      "both_true_indep_bunch": 64,
+      "both_true_indep_bunch_rate": 0.9275,
+      "both_true_indep_bunch_ci95": [
+        0.838938,
+        0.976053
+      ],
+      "both_true_indep_bunch_ci95_pct_1dec": [
+        83.9,
+        97.6
+      ],
+      "both_background": 0,
+      "rater_a_dist": {
+        "fragment": 2,
+        "fg_bunch": 66,
+        "rear_bunch": 1
+      },
+      "rater_b_dist": {
+        "rear_bunch": 1,
+        "fg_bunch": 65,
+        "fragment": 3
+      },
+      "z_img_n": 69,
+      "z_img_median": 0.2977,
+      "z_img_iqr": [
+        0.2163,
+        0.3806
+      ]
+    },
+    "SWJTU_miss": {
+      "n": 45,
+      "n_unique_images": 20,
+      "exact_5cls_agree": 25,
+      "both_fg_bunch": 4,
+      "both_rear_bunch": 21,
+      "both_true_indep_bunch": 45,
+      "both_true_indep_bunch_rate": 1.0,
+      "both_true_indep_bunch_ci95": [
+        0.921295,
+        1.0
+      ],
+      "both_true_indep_bunch_ci95_pct_1dec": [
+        92.1,
+        100.0
+      ],
+      "both_background": 0,
+      "rater_a_dist": {
+        "rear_bunch": 21,
+        "fg_bunch": 24
+      },
+      "rater_b_dist": {
+        "rear_bunch": 41,
+        "fg_bunch": 4
+      },
+      "z_img_n": 45,
+      "z_img_median": -0.259,
+      "z_img_iqr": [
+        -0.45,
+        -0.1283
+      ]
+    },
+    "Aguiar_gt": {
+      "n": 18,
+      "n_unique_images": 11,
+      "exact_5cls_agree": 9,
+      "both_fg_bunch": 3,
+      "both_rear_bunch": 2,
+      "both_true_indep_bunch": 8,
+      "both_true_indep_bunch_rate": 0.4444,
+      "both_true_indep_bunch_ci95": [
+        0.215302,
+        0.692428
+      ],
+      "both_true_indep_bunch_ci95_pct_1dec": [
+        21.5,
+        69.2
+      ],
+      "both_background": 4,
+      "rater_a_dist": {
+        "rear_bunch": 6,
+        "background": 7,
+        "fg_bunch": 5
+      },
+      "rater_b_dist": {
+        "ambiguous": 5,
+        "fg_bunch": 5,
+        "background": 4,
+        "rear_bunch": 3,
+        "fragment": 1
+      },
+      "z_img_n": 18,
+      "z_img_median": 0.0306,
+      "z_img_iqr": [
+        -0.042,
+        0.0651
+      ]
+    },
+    "Aguiar_miss": {
+      "n": 18,
+      "n_unique_images": 13,
+      "exact_5cls_agree": 9,
+      "both_fg_bunch": 0,
+      "both_rear_bunch": 1,
+      "both_true_indep_bunch": 1,
+      "both_true_indep_bunch_rate": 0.0556,
+      "both_true_indep_bunch_ci95": [
+        0.001406,
+        0.272944
+      ],
+      "both_true_indep_bunch_ci95_pct_1dec": [
+        0.1,
+        27.3
+      ],
+      "both_background": 8,
+      "rater_a_dist": {
+        "background": 16,
+        "rear_bunch": 2
+      },
+      "rater_b_dist": {
+        "background": 8,
+        "rear_bunch": 1,
+        "ambiguous": 9
+      },
+      "z_img_n": 18,
+      "z_img_median": 0.1067,
+      "z_img_iqr": [
+        -0.0554,
+        0.2021
+      ]
+    }
+  },
+  "aguiar_miss_by_batch_generator": {
+    "batch1_T_src_conf_ge_035": {
+      "n": 3,
+      "n_unique_images": 3,
+      "exact_5cls_agree": 3,
+      "both_fg_bunch": 0,
+      "both_rear_bunch": 1,
+      "both_true_indep_bunch": 1,
+      "both_true_indep_bunch_rate": 0.3333,
+      "both_true_indep_bunch_ci95": [
+        0.008404,
+        0.905701
+      ],
+      "both_true_indep_bunch_ci95_pct_1dec": [
+        0.8,
+        90.6
+      ],
+      "both_background": 2,
+      "rater_a_dist": {
+        "background": 2,
+        "rear_bunch": 1
+      },
+      "rater_b_dist": {
+        "background": 2,
+        "rear_bunch": 1
+      },
+      "z_img_n": 3,
+      "z_img_median": 0.0199,
+      "z_img_iqr": [
+        -0.2959,
+        0.301
+      ]
+    },
+    "batch2_RF_K10_dedup050": {
+      "n": 15,
+      "n_unique_images": 10,
+      "exact_5cls_agree": 6,
+      "both_fg_bunch": 0,
+      "both_rear_bunch": 0,
+      "both_true_indep_bunch": 0,
+      "both_true_indep_bunch_rate": 0.0,
+      "both_true_indep_bunch_ci95": [
+        0.0,
+        0.218019
+      ],
+      "both_true_indep_bunch_ci95_pct_1dec": [
+        0.0,
+        21.8
+      ],
+      "both_background": 6,
+      "rater_a_dist": {
+        "background": 14,
+        "rear_bunch": 1
+      },
+      "rater_b_dist": {
+        "background": 6,
+        "ambiguous": 9
+      },
+      "z_img_n": 15,
+      "z_img_median": 0.1257,
+      "z_img_iqr": [
+        -0.0419,
+        0.196
+      ]
+    }
+  },
+  "mechanistic_subgroups": {
+    "SWJTU_miss_low_z_lt_neg015": {
+      "n": 32,
+      "n_unique_images": 16,
+      "exact_5cls_agree": 20,
+      "both_fg_bunch": 3,
+      "both_rear_bunch": 17,
+      "both_true_indep_bunch": 32,
+      "both_true_indep_bunch_rate": 1.0,
+      "both_true_indep_bunch_ci95": [
+        0.891119,
+        1.0
+      ],
+      "both_true_indep_bunch_ci95_pct_1dec": [
+        89.1,
+        100.0
+      ],
+      "both_background": 0,
+      "rater_a_dist": {
+        "rear_bunch": 17,
+        "fg_bunch": 15
+      },
+      "rater_b_dist": {
+        "rear_bunch": 29,
+        "fg_bunch": 3
+      },
+      "z_img_n": 32,
+      "z_img_median": -0.3368,
+      "z_img_iqr": [
+        -0.4888,
+        -0.247
+      ]
+    },
+    "SWJTU_miss_high_z_ge_neg015": {
+      "n": 13,
+      "n_unique_images": 9,
+      "exact_5cls_agree": 5,
+      "both_fg_bunch": 1,
+      "both_rear_bunch": 4,
+      "both_true_indep_bunch": 13,
+      "both_true_indep_bunch_rate": 1.0,
+      "both_true_indep_bunch_ci95": [
+        0.752947,
+        1.0
+      ],
+      "both_true_indep_bunch_ci95_pct_1dec": [
+        75.3,
+        100.0
+      ],
+      "both_background": 0,
+      "rater_a_dist": {
+        "fg_bunch": 9,
+        "rear_bunch": 4
+      },
+      "rater_b_dist": {
+        "rear_bunch": 12,
+        "fg_bunch": 1
+      },
+      "z_img_n": 13,
+      "z_img_median": -0.058,
+      "z_img_iqr": [
+        -0.1137,
+        0.0633
+      ]
+    },
+    "Aguiar_gt_May_11_05_2021": {
+      "n": 9,
+      "n_unique_images": 7,
+      "exact_5cls_agree": 4,
+      "both_fg_bunch": 0,
+      "both_rear_bunch": 0,
+      "both_true_indep_bunch": 0,
+      "both_true_indep_bunch_rate": 0.0,
+      "both_true_indep_bunch_ci95": [
+        0.0,
+        0.336267
+      ],
+      "both_true_indep_bunch_ci95_pct_1dec": [
+        0.0,
+        33.6
+      ],
+      "both_background": 4,
+      "rater_a_dist": {
+        "rear_bunch": 2,
+        "background": 7
+      },
+      "rater_b_dist": {
+        "ambiguous": 5,
+        "background": 4
+      },
+      "z_img_n": 9,
+      "z_img_median": 0.0239,
+      "z_img_iqr": [
+        -0.0433,
+        0.1477
+      ]
+    },
+    "Aguiar_gt_June_23_06_2021": {
+      "n": 9,
+      "n_unique_images": 4,
+      "exact_5cls_agree": 5,
+      "both_fg_bunch": 3,
+      "both_rear_bunch": 2,
+      "both_true_indep_bunch": 8,
+      "both_true_indep_bunch_rate": 0.8889,
+      "both_true_indep_bunch_ci95": [
+        0.517503,
+        0.997191
+      ],
+      "both_true_indep_bunch_ci95_pct_1dec": [
+        51.8,
+        99.7
+      ],
+      "both_background": 0,
+      "rater_a_dist": {
+        "rear_bunch": 4,
+        "fg_bunch": 5
+      },
+      "rater_b_dist": {
+        "fg_bunch": 5,
+        "rear_bunch": 3,
+        "fragment": 1
+      },
+      "z_img_n": 9,
+      "z_img_median": 0.0373,
+      "z_img_iqr": [
+        -0.038,
+        0.0572
+      ]
+    },
+    "Aguiar_miss_May_11_05_2021": {
+      "n": 17,
+      "n_unique_images": 12,
+      "exact_5cls_agree": 8,
+      "both_fg_bunch": 0,
+      "both_rear_bunch": 0,
+      "both_true_indep_bunch": 0,
+      "both_true_indep_bunch_rate": 0.0,
+      "both_true_indep_bunch_ci95": [
+        0.0,
+        0.195064
+      ],
+      "both_true_indep_bunch_ci95_pct_1dec": [
+        0.0,
+        19.5
+      ],
+      "both_background": 8,
+      "rater_a_dist": {
+        "background": 16,
+        "rear_bunch": 1
+      },
+      "rater_b_dist": {
+        "background": 8,
+        "ambiguous": 9
+      },
+      "z_img_n": 17,
+      "z_img_median": 0.1257,
+      "z_img_iqr": [
+        -0.0688,
+        0.2081
+      ]
+    },
+    "Aguiar_miss_June_23_06_2021": {
+      "n": 1,
+      "n_unique_images": 1,
+      "exact_5cls_agree": 1,
+      "both_fg_bunch": 0,
+      "both_rear_bunch": 1,
+      "both_true_indep_bunch": 1,
+      "both_true_indep_bunch_rate": 1.0,
+      "both_true_indep_bunch_ci95": [
+        0.025,
+        1.0
+      ],
+      "both_true_indep_bunch_ci95_pct_1dec": [
+        2.5,
+        100.0
+      ],
+      "both_background": 0,
+      "rater_a_dist": {
+        "rear_bunch": 1
+      },
+      "rater_b_dist": {
+        "rear_bunch": 1
+      },
+      "z_img_n": 1,
+      "z_img_median": 0.0199,
+      "z_img_iqr": [
+        0.0199,
+        0.0199
+      ]
+    },
+    "Aguiar_miss_conf_ge_035": {
+      "n": 17,
+      "n_unique_images": 13,
+      "exact_5cls_agree": 9,
+      "both_fg_bunch": 0,
+      "both_rear_bunch": 1,
+      "both_true_indep_bunch": 1,
+      "both_true_indep_bunch_rate": 0.0588,
+      "both_true_indep_bunch_ci95": [
+        0.001488,
+        0.286889
+      ],
+      "both_true_indep_bunch_ci95_pct_1dec": [
+        0.1,
+        28.7
+      ],
+      "both_background": 8,
+      "rater_a_dist": {
+        "background": 15,
+        "rear_bunch": 2
+      },
+      "rater_b_dist": {
+        "background": 8,
+        "rear_bunch": 1,
+        "ambiguous": 8
+      },
+      "z_img_n": 17,
+      "z_img_median": 0.0878,
+      "z_img_iqr": [
+        -0.0688,
+        0.184
+      ]
+    },
+    "Aguiar_adapt_pool_phenology": {
+      "total": 595,
+      "May_11_05_2021_post_bloom_tiny_grape_bunch": 564,
+      "June_23_06_2021_medium_grape_bunch": 31,
+      "May_pct": 0.9479
+    },
+    "Aguiar_blind_test_phenology": {
+      "total": 710,
+      "May_11_05_2021_post_bloom_tiny_grape_bunch": 100,
+      "June_23_06_2021_medium_grape_bunch": 610,
+      "June_pct": 0.8592
+    }
+  },
+  "swjtu_human_fg_vs_rear_2d_vs_3d": {
+    "gt_consensus_fg_64_vs_miss_consensus_rear_21": {
+      "2d_norm_area": {
+        "n_fg": 64,
+        "n_rear": 21,
+        "auroc": 0.9888,
+        "rear_cap_at_0pct_fg_excl_count": 7,
+        "rear_cap_at_0pct_fg_excl_rate": 0.3333,
+        "rear_cap_at_0pct_fg_excl_pct_1dec": 33.3,
+        "min_fg_score": 0.002732,
+        "max_rear_score": 0.010188
+      },
+      "3d_z_img": {
+        "n_fg": 64,
+        "n_rear": 21,
+        "auroc": 0.965,
+        "rear_cap_at_0pct_fg_excl_count": 20,
+        "rear_cap_at_0pct_fg_excl_rate": 0.9524,
+        "rear_cap_at_0pct_fg_excl_pct_1dec": 95.2,
+        "min_fg_score": 0.068409,
+        "max_rear_score": 0.384867
+      }
+    },
+    "all_consensus_fg_68_vs_all_consensus_rear_21": {
+      "2d_norm_area": {
+        "n_fg": 68,
+        "n_rear": 21,
+        "auroc": 0.9895,
+        "rear_cap_at_0pct_fg_excl_count": 7,
+        "rear_cap_at_0pct_fg_excl_rate": 0.3333,
+        "rear_cap_at_0pct_fg_excl_pct_1dec": 33.3,
+        "min_fg_score": 0.002732,
+        "max_rear_score": 0.010188
+      },
+      "3d_z_img": {
+        "n_fg": 68,
+        "n_rear": 21,
+        "auroc": 0.9419,
+        "rear_cap_at_0pct_fg_excl_count": 0,
+        "rear_cap_at_0pct_fg_excl_rate": 0.0,
+        "rear_cap_at_0pct_fg_excl_pct_1dec": 0.0,
+        "min_fg_score": -0.61508,
+        "max_rear_score": 0.384867
+      },
+      "four_miss_consensus_fg_z_img": [
+        -0.6151,
+        -0.2808,
+        -0.259,
+        0.5043
+      ],
+      "physical_note": "Under SWJTU's overhead horizontal pergola trellis slant-range geometry, 4 unannotated foreground bunches hanging further along the overhead canopy plane have slant-range disparity (min z_img = -0.6151) overlapping rear-row bunches (max z_img = 0.3849), reducing 3D cap@0% from 95.2% to 0.0%."
+    }
+  }
+}

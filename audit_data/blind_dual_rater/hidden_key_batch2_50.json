@@ -1,0 +1,729 @@
+[
+  {
+    "sample_id": "supp_001",
+    "ds": "Aguiar",
+    "img_id": "Aguiar/aveleda_23_06_2021_112",
+    "box": [
+      111.2,
+      210.4,
+      166.4,
+      263.2
+    ],
+    "role": "gt",
+    "stratum": "Aguiar_gt"
+  },
+  {
+    "sample_id": "supp_002",
+    "ds": "Aguiar",
+    "img_id": "Aguiar/aveleda_11_05_2021_287",
+    "box": [
+      430.32,
+      94.68,
+      461.01,
+      123.86
+    ],
+    "conf": 0.37001,
+    "role": "miss",
+    "stratum": "Aguiar_miss_rfk10"
+  },
+  {
+    "sample_id": "supp_003",
+    "ds": "Aguiar",
+    "img_id": "Aguiar/aveleda_11_05_2021_349",
+    "box": [
+      893.63,
+      402.04,
+      920.38,
+      423.12
+    ],
+    "conf": 0.49337,
+    "role": "miss",
+    "stratum": "Aguiar_miss_rfk10"
+  },
+  {
+    "sample_id": "supp_004",
+    "ds": "Aguiar",
+    "img_id": "Aguiar/aveleda_11_05_2021_247",
+    "box": [
+      693.21,
+      347.92,
+      723.44,
+      378.28
+    ],
+    "conf": 0.36541,
+    "role": "miss",
+    "stratum": "Aguiar_miss_rfk10"
+  },
+  {
+    "sample_id": "supp_005",
+    "ds": "SWJTU",
+    "img_id": "SWJTU/val_1066_RGB",
+    "box": [
+      943.73,
+      231.27,
+      1001.68,
+      311.62
+    ],
+    "conf": 0.82951,
+    "z_img": 0.3848671476332923,
+    "role": "miss",
+    "stratum": "SWJTU_miss_high_z"
+  },
+  {
+    "sample_id": "supp_006",
+    "ds": "Aguiar",
+    "img_id": "Aguiar/aveleda_11_05_2021_285",
+    "box": [
+      632.85,
+      193.04,
+      661.54,
+      224.59
+    ],
+    "conf": 0.45514,
+    "role": "miss",
+    "stratum": "Aguiar_miss_rfk10"
+  },
+  {
+    "sample_id": "supp_007",
+    "ds": "SWJTU",
+    "img_id": "SWJTU/train_963_RGB",
+    "box": [
+      508.05,
+      234.87,
+      564.62,
+      325.24
+    ],
+    "conf": 0.50908,
+    "z_img": -0.25456156914124967,
+    "role": "miss",
+    "stratum": "SWJTU_miss_low_z"
+  },
+  {
+    "sample_id": "supp_008",
+    "ds": "SWJTU",
+    "img_id": "SWJTU/train_214",
+    "box": [
+      794.96,
+      515.65,
+      817.73,
+      548.89
+    ],
+    "conf": 0.38667,
+    "z_img": -0.35160398288243766,
+    "role": "miss",
+    "stratum": "SWJTU_miss_low_z"
+  },
+  {
+    "sample_id": "supp_009",
+    "ds": "SWJTU",
+    "img_id": "SWJTU/val_128",
+    "box": [
+      958.99,
+      506.81,
+      989.97,
+      562.15
+    ],
+    "conf": 0.42992,
+    "z_img": -0.42065791898467775,
+    "role": "miss",
+    "stratum": "SWJTU_miss_low_z"
+  },
+  {
+    "sample_id": "supp_010",
+    "ds": "SWJTU",
+    "img_id": "SWJTU/val_542",
+    "box": [
+      128.13,
+      400.86,
+      166.88,
+      455.57
+    ],
+    "conf": 0.37511,
+    "z_img": -0.17691737680622452,
+    "role": "miss",
+    "stratum": "SWJTU_miss_low_z"
+  },
+  {
+    "sample_id": "supp_011",
+    "ds": "Aguiar",
+    "img_id": "Aguiar/aveleda_11_05_2021_328",
+    "box": [
+      739.72,
+      273.54,
+      784.95,
+      305.97
+    ],
+    "conf": 0.40434,
+    "role": "miss",
+    "stratum": "Aguiar_miss_rfk10"
+  },
+  {
+    "sample_id": "supp_012",
+    "ds": "SWJTU",
+    "img_id": "SWJTU/train_214",
+    "box": [
+      667.91,
+      450.66,
+      734.54,
+      570.2
+    ],
+    "conf": 0.88885,
+    "z_img": -0.040039113840201035,
+    "role": "miss",
+    "stratum": "SWJTU_miss_high_z"
+  },
+  {
+    "sample_id": "supp_013",
+    "ds": "SWJTU",
+    "img_id": "SWJTU/train_856",
+    "box": [
+      484.74,
+      483.17,
+      519.05,
+      536.55
+    ],
+    "conf": 0.39675,
+    "z_img": -0.0832576182052288,
+    "role": "miss",
+    "stratum": "SWJTU_miss_high_z"
+  },
+  {
+    "sample_id": "supp_014",
+    "ds": "Aguiar",
+    "img_id": "Aguiar/aveleda_11_05_2021_286",
+    "box": [
+      845.1,
+      93.76,
+      872.38,
+      125.71
+    ],
+    "conf": 0.35284,
+    "role": "miss",
+    "stratum": "Aguiar_miss_rfk10"
+  },
+  {
+    "sample_id": "supp_015",
+    "ds": "SWJTU",
+    "img_id": "SWJTU/val_542",
+    "box": [
+      0.03,
+      348.91,
+      58.97,
+      553.3
+    ],
+    "conf": 0.66902,
+    "z_img": 0.5042608373471656,
+    "role": "miss",
+    "stratum": "SWJTU_miss_high_z"
+  },
+  {
+    "sample_id": "supp_016",
+    "ds": "SWJTU",
+    "img_id": "SWJTU/train_630",
+    "box": [
+      0.34,
+      439.13,
+      141.48,
+      589.79
+    ],
+    "z_img": 0.3995308835027365,
+    "role": "gt",
+    "stratum": "SWJTU_gt"
+  },
+  {
+    "sample_id": "supp_017",
+    "ds": "SWJTU",
+    "img_id": "SWJTU/train_26",
+    "box": [
+      297.32,
+      389.09,
+      360.76,
+      452.56
+    ],
+    "conf": 0.60472,
+    "z_img": -0.11551651525178991,
+    "role": "miss",
+    "stratum": "SWJTU_miss_high_z"
+  },
+  {
+    "sample_id": "supp_018",
+    "ds": "Aguiar",
+    "img_id": "Aguiar/aveleda_11_05_2021_285",
+    "box": [
+      717.63,
+      0.19,
+      744.23,
+      24.69
+    ],
+    "conf": 0.38887,
+    "role": "miss",
+    "stratum": "Aguiar_miss_rfk10"
+  },
+  {
+    "sample_id": "supp_019",
+    "ds": "SWJTU",
+    "img_id": "SWJTU/train_302",
+    "box": [
+      326.49,
+      473.99,
+      379.5,
+      552.66
+    ],
+    "conf": 0.70525,
+    "z_img": -0.30803365073495426,
+    "role": "miss",
+    "stratum": "SWJTU_miss_low_z"
+  },
+  {
+    "sample_id": "supp_020",
+    "ds": "SWJTU",
+    "img_id": "SWJTU/train_214",
+    "box": [
+      89.37,
+      388.14,
+      140.32,
+      485.26
+    ],
+    "conf": 0.41082,
+    "z_img": -0.2244209153900344,
+    "role": "miss",
+    "stratum": "SWJTU_miss_low_z"
+  },
+  {
+    "sample_id": "supp_021",
+    "ds": "Aguiar",
+    "img_id": "Aguiar/aveleda_11_05_2021_285",
+    "box": [
+      844.61,
+      83.36,
+      873.42,
+      113.11
+    ],
+    "conf": 0.34159,
+    "role": "miss",
+    "stratum": "Aguiar_miss_rfk10"
+  },
+  {
+    "sample_id": "supp_022",
+    "ds": "SWJTU",
+    "img_id": "SWJTU/train_244",
+    "box": [
+      184.78,
+      512.3,
+      241.75,
+      590.61
+    ],
+    "conf": 0.8118,
+    "z_img": -0.1680606114823251,
+    "role": "miss",
+    "stratum": "SWJTU_miss_low_z"
+  },
+  {
+    "sample_id": "supp_023",
+    "ds": "Aguiar",
+    "img_id": "Aguiar/aveleda_11_05_2021_44",
+    "box": [
+      289.51,
+      137.35,
+      313.22,
+      162.27
+    ],
+    "conf": 0.45933,
+    "role": "miss",
+    "stratum": "Aguiar_miss_rfk10"
+  },
+  {
+    "sample_id": "supp_024",
+    "ds": "SWJTU",
+    "img_id": "SWJTU/train_652",
+    "box": [
+      425.3,
+      416.85,
+      486.89,
+      493.86
+    ],
+    "conf": 0.52596,
+    "z_img": -0.13216453135536074,
+    "role": "miss",
+    "stratum": "SWJTU_miss_high_z"
+  },
+  {
+    "sample_id": "supp_025",
+    "ds": "Aguiar",
+    "img_id": "Aguiar/aveleda_11_05_2021_286",
+    "box": [
+      488.49,
+      55.05,
+      513.03,
+      85.3
+    ],
+    "conf": 0.45735,
+    "role": "miss",
+    "stratum": "Aguiar_miss_rfk10"
+  },
+  {
+    "sample_id": "supp_026",
+    "ds": "Aguiar",
+    "img_id": "Aguiar/aveleda_11_05_2021_247",
+    "box": [
+      373.15,
+      181.62,
+      424.84,
+      213.28
+    ],
+    "conf": 0.35267,
+    "role": "miss",
+    "stratum": "Aguiar_miss_rfk10"
+  },
+  {
+    "sample_id": "supp_027",
+    "ds": "SWJTU",
+    "img_id": "SWJTU/train_1776",
+    "box": [
+      927.5,
+      272.63,
+      984.79,
+      325.33
+    ],
+    "conf": 0.69759,
+    "z_img": -0.17506631299734748,
+    "role": "miss",
+    "stratum": "SWJTU_miss_low_z"
+  },
+  {
+    "sample_id": "supp_028",
+    "ds": "Aguiar",
+    "img_id": "Aguiar/aveleda_11_05_2021_286",
+    "box": [
+      466.76,
+      25.46,
+      500.85,
+      58.86
+    ],
+    "conf": 0.52754,
+    "role": "miss",
+    "stratum": "Aguiar_miss_rfk10"
+  },
+  {
+    "sample_id": "supp_029",
+    "ds": "SWJTU",
+    "img_id": "SWJTU/val_400",
+    "box": [
+      108.04,
+      488.18,
+      174.31,
+      581.07
+    ],
+    "conf": 0.38999,
+    "z_img": -0.0337987516906358,
+    "role": "miss",
+    "stratum": "SWJTU_miss_high_z"
+  },
+  {
+    "sample_id": "supp_030",
+    "ds": "SWJTU",
+    "img_id": "SWJTU/val_102",
+    "box": [
+      770.05,
+      485.85,
+      830.24,
+      590.72
+    ],
+    "conf": 0.84765,
+    "z_img": -0.4500400962309543,
+    "role": "miss",
+    "stratum": "SWJTU_miss_low_z"
+  },
+  {
+    "sample_id": "supp_031",
+    "ds": "SWJTU",
+    "img_id": "SWJTU/train_652",
+    "box": [
+      834.62,
+      440.24,
+      861.53,
+      517.6
+    ],
+    "conf": 0.39096,
+    "z_img": -0.4679703304113284,
+    "role": "miss",
+    "stratum": "SWJTU_miss_low_z"
+  },
+  {
+    "sample_id": "supp_032",
+    "ds": "SWJTU",
+    "img_id": "SWJTU/val_550",
+    "box": [
+      949.9,
+      484.04,
+      1001.91,
+      575.37
+    ],
+    "conf": 0.6146,
+    "z_img": -0.1282822208859491,
+    "role": "miss",
+    "stratum": "SWJTU_miss_high_z"
+  },
+  {
+    "sample_id": "supp_033",
+    "ds": "SWJTU",
+    "img_id": "SWJTU/val_550",
+    "box": [
+      0.23,
+      470.55,
+      148.10999999999999,
+      590.13
+    ],
+    "z_img": 0.5111244738424534,
+    "role": "gt",
+    "stratum": "SWJTU_gt"
+  },
+  {
+    "sample_id": "supp_034",
+    "ds": "SWJTU",
+    "img_id": "SWJTU/val_128",
+    "box": [
+      94.2,
+      387.84,
+      182.45,
+      480.83
+    ],
+    "conf": 0.5292,
+    "z_img": -0.25895845073619944,
+    "role": "miss",
+    "stratum": "SWJTU_miss_low_z"
+  },
+  {
+    "sample_id": "supp_035",
+    "ds": "Aguiar",
+    "img_id": "Aguiar/aveleda_23_06_2021_112",
+    "box": [
+      208.8,
+      232.0,
+      251.20000000000002,
+      289.6
+    ],
+    "role": "gt",
+    "stratum": "Aguiar_gt"
+  },
+  {
+    "sample_id": "supp_036",
+    "ds": "SWJTU",
+    "img_id": "SWJTU/train_214",
+    "box": [
+      259.93,
+      439.02,
+      305.14,
+      548.68
+    ],
+    "conf": 0.62331,
+    "z_img": -0.059890439189544405,
+    "role": "miss",
+    "stratum": "SWJTU_miss_high_z"
+  },
+  {
+    "sample_id": "supp_037",
+    "ds": "Aguiar",
+    "img_id": "Aguiar/aveleda_23_06_2021_92",
+    "box": [
+      12.8,
+      286.4,
+      70.4,
+      330.4
+    ],
+    "role": "gt",
+    "stratum": "Aguiar_gt"
+  },
+  {
+    "sample_id": "supp_038",
+    "ds": "SWJTU",
+    "img_id": "SWJTU/val_550",
+    "box": [
+      991.21,
+      461.14,
+      1023.64,
+      528.76
+    ],
+    "conf": 0.38969,
+    "z_img": -0.17558628983764282,
+    "role": "miss",
+    "stratum": "SWJTU_miss_low_z"
+  },
+  {
+    "sample_id": "supp_039",
+    "ds": "SWJTU",
+    "img_id": "SWJTU/val_400",
+    "box": [
+      985.84,
+      481.86,
+      1019.56,
+      532.24
+    ],
+    "conf": 0.42958,
+    "z_img": -0.5300960466479646,
+    "role": "miss",
+    "stratum": "SWJTU_miss_low_z"
+  },
+  {
+    "sample_id": "supp_040",
+    "ds": "SWJTU",
+    "img_id": "SWJTU/train_104",
+    "box": [
+      437.33,
+      397.12,
+      514.61,
+      514.75
+    ],
+    "conf": 0.91027,
+    "z_img": -0.6150803164708702,
+    "role": "miss",
+    "stratum": "SWJTU_miss_low_z"
+  },
+  {
+    "sample_id": "supp_041",
+    "ds": "Aguiar",
+    "img_id": "Aguiar/aveleda_11_05_2021_72",
+    "box": [
+      538.15,
+      248.49,
+      565.24,
+      269.35
+    ],
+    "conf": 0.48485,
+    "role": "miss",
+    "stratum": "Aguiar_miss_rfk10"
+  },
+  {
+    "sample_id": "supp_042",
+    "ds": "SWJTU",
+    "img_id": "SWJTU/train_244",
+    "box": [
+      268.32,
+      423.48,
+      329.8,
+      533.85
+    ],
+    "conf": 0.88813,
+    "z_img": -0.280805675789126,
+    "role": "miss",
+    "stratum": "SWJTU_miss_low_z"
+  },
+  {
+    "sample_id": "supp_043",
+    "ds": "SWJTU",
+    "img_id": "SWJTU/train_608",
+    "box": [
+      164.07,
+      525.33,
+      189.99,
+      566.35
+    ],
+    "conf": 0.61223,
+    "z_img": -0.5235060664869179,
+    "role": "miss",
+    "stratum": "SWJTU_miss_low_z"
+  },
+  {
+    "sample_id": "supp_044",
+    "ds": "Aguiar",
+    "img_id": "Aguiar/aveleda_11_05_2021_27",
+    "box": [
+      337.29,
+      65.91,
+      359.63,
+      87.37
+    ],
+    "conf": 0.44389,
+    "role": "miss",
+    "stratum": "Aguiar_miss_rfk10"
+  },
+  {
+    "sample_id": "supp_045",
+    "ds": "SWJTU",
+    "img_id": "SWJTU/train_104",
+    "box": [
+      876.08,
+      423.9,
+      903.76,
+      460.42
+    ],
+    "conf": 0.36345,
+    "z_img": -0.3596259889714697,
+    "role": "miss",
+    "stratum": "SWJTU_miss_low_z"
+  },
+  {
+    "sample_id": "supp_046",
+    "ds": "SWJTU",
+    "img_id": "SWJTU/train_24",
+    "box": [
+      765.93,
+      462.03,
+      793.28,
+      499.08
+    ],
+    "conf": 0.38245,
+    "z_img": -0.5772423913650604,
+    "role": "miss",
+    "stratum": "SWJTU_miss_low_z"
+  },
+  {
+    "sample_id": "supp_047",
+    "ds": "SWJTU",
+    "img_id": "SWJTU/val_542",
+    "box": [
+      448.43,
+      491.1,
+      474.44,
+      534.86
+    ],
+    "conf": 0.4055,
+    "z_img": -0.5257502778806965,
+    "role": "miss",
+    "stratum": "SWJTU_miss_low_z"
+  },
+  {
+    "sample_id": "supp_048",
+    "ds": "Aguiar",
+    "img_id": "Aguiar/aveleda_11_05_2021_284",
+    "box": [
+      2.73,
+      56.83,
+      24.48,
+      77.68
+    ],
+    "conf": 0.40346,
+    "role": "miss",
+    "stratum": "Aguiar_miss_rfk10"
+  },
+  {
+    "sample_id": "supp_049",
+    "ds": "SWJTU",
+    "img_id": "SWJTU/train_1776",
+    "box": [
+      0.36,
+      349.25,
+      47.19,
+      469.66
+    ],
+    "conf": 0.88722,
+    "z_img": -0.15152519893899205,
+    "role": "miss",
+    "stratum": "SWJTU_miss_low_z"
+  },
+  {
+    "sample_id": "supp_050",
+    "ds": "SWJTU",
+    "img_id": "SWJTU/val_74",
+    "box": [
+      869.12,
+      516.58,
+      929.92,
+      590.78
+    ],
+    "conf": 0.49732,
+    "z_img": 0.08415434891966132,
+    "role": "miss",
+    "stratum": "SWJTU_miss_high_z"
+  }
+]

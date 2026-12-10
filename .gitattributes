@@ -1,0 +1,7 @@
+* text=auto eol=lf
+audit_data/blind_dual_rater/*.csv -text
+audit_data/blind_dual_rater/*.json -text
+manifests/*.json -text
+artifacts/*.json -text
+artifacts/*.jsonl -text
+*.png binary

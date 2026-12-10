@@ -1,0 +1,31 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+.venv_*/
+venv/
+env/
+
+# Local dataset & training outputs (never commit raw imagery or weights)
+data/
+datasets/
+runs/
+checkpoints/
+outputs/
+_tmp*/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.npy
+*.cache
+
+# OS & editor metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
